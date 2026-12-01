@@ -1,0 +1,1444 @@
+{
+  "generated_at": "2026-12-01T03:45:57+00:00",
+  "date": "2026-11-30",
+  "season": 2026,
+  "week": 12,
+  "model_version": "td-0.1.0",
+  "n_games": 1,
+  "n_games_today": 1,
+  "window": "late",
+  "window_label": "late games (4pm ET and later)",
+  "n_players_scored": 32,
+  "odds_available": true,
+  "game_lines_available": true,
+  "seasons_used": [
+    2026,
+    2025
+  ],
+  "current_season_games": 11,
+  "cold_start": false,
+  "league": {
+    "rush_td_per_team_game": 0.938,
+    "rec_td_per_team_game": 1.491
+  },
+  "top_n": 20,
+  "ev_min_prob": 0.1,
+  "ev_max_ratio": 1.3,
+  "games": [
+    {
+      "game_id": "2026_12_CAR_TB",
+      "season": 2026,
+      "week": 12,
+      "game_type": "REG",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "home_team": "TB",
+      "away_team": "CAR",
+      "roof": "outdoors",
+      "stadium": "Raymond James Stadium",
+      "home_score": null,
+      "away_score": null
+    }
+  ],
+  "players": [
+    {
+      "player_id": "00-0036555",
+      "name": "Chuba Hubbard",
+      "position": "RB",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.97433,
+      "lambda_rush": 0.69347,
+      "lambda_rec": 0.28086,
+      "prob": 0.62255,
+      "expected_tds": 0.9743,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.5157,
+        "rec": 0.0926
+      },
+      "usage": {
+        "carries": 271.0,
+        "goal_line_carries": 16.2,
+        "targets": 59.4,
+        "red_zone_targets": 8.6,
+        "prior_rush_tds": 9.6,
+        "prior_rec_tds": 3.8
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": -165,
+      "odds": null
+    },
+    {
+      "player_id": "00-0040124",
+      "name": "Tetairoa McMillan",
+      "position": "WR",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.73411,
+      "lambda_rush": 0.0342,
+      "lambda_rec": 0.69991,
+      "prob": 0.52007,
+      "expected_tds": 0.7341,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0254,
+        "rec": 0.2307
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 161.2,
+        "red_zone_targets": 22.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 8.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": -108,
+      "odds": {
+        "best_price_decimal": 21.0,
+        "best_price_american": 2000,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0476,
+        "fair_prob": 0.0629,
+        "n_books": 3,
+        "two_sided": false,
+        "ev_per_dollar": 9.9215,
+        "edge_vs_fair": 0.4572
+      }
+    },
+    {
+      "player_id": "00-0039361",
+      "name": "Bucky Irving",
+      "position": "RB",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.7151,
+      "lambda_rush": 0.55559,
+      "lambda_rec": 0.15951,
+      "prob": 0.51086,
+      "expected_tds": 0.7151,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.3454,
+        "rec": 0.1032
+      },
+      "usage": {
+        "carries": 288.8,
+        "goal_line_carries": 9.0,
+        "targets": 53.0,
+        "red_zone_targets": 10.4,
+        "prior_rush_tds": 8.6,
+        "prior_rec_tds": 2.8
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": -104,
+      "odds": null
+    },
+    {
+      "player_id": "00-0036919",
+      "name": "Kenny Gainwell",
+      "position": "RB",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "medium",
+      "rookie": false,
+      "changed_teams": true,
+      "lambda": 0.52229,
+      "lambda_rush": 0.31013,
+      "lambda_rec": 0.21216,
+      "prob": 0.40684,
+      "expected_tds": 0.5223,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.1928,
+        "rec": 0.1372
+      },
+      "usage": {
+        "carries": 135.39999999999998,
+        "goal_line_carries": 6.3999999999999995,
+        "targets": 77.0,
+        "red_zone_targets": 14.2,
+        "prior_rush_tds": 3.0,
+        "prior_rec_tds": 2.8
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": 146,
+      "odds": {
+        "best_price_decimal": 9.0,
+        "best_price_american": 800,
+        "best_book": "FanDuel",
+        "implied_prob": 0.1111,
+        "fair_prob": 0.1153,
+        "n_books": 4,
+        "two_sided": false,
+        "ev_per_dollar": 2.6616,
+        "edge_vs_fair": 0.2915
+      }
+    },
+    {
+      "player_id": "00-0039491",
+      "name": "Jalen Coker",
+      "position": "WR",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.43069,
+      "lambda_rush": 0.03314,
+      "lambda_rec": 0.39755,
+      "prob": 0.34994,
+      "expected_tds": 0.4307,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0246,
+        "rec": 0.1311
+      },
+      "usage": {
+        "carries": 2.0,
+        "goal_line_carries": 0.0,
+        "targets": 87.0,
+        "red_zone_targets": 13.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 4.8
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 186,
+      "odds": null
+    },
+    {
+      "player_id": "00-0031610",
+      "name": "Darren Waller",
+      "position": "TE",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "medium",
+      "rookie": false,
+      "changed_teams": true,
+      "lambda": 0.40433,
+      "lambda_rush": 0.03382,
+      "lambda_rec": 0.37051,
+      "prob": 0.33258,
+      "expected_tds": 0.4043,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0251,
+        "rec": 0.1222
+      },
+      "usage": {
+        "carries": 0.6,
+        "goal_line_carries": 0.0,
+        "targets": 63.0,
+        "red_zone_targets": 10.8,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 7.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 201,
+      "odds": {
+        "best_price_decimal": 31.0,
+        "best_price_american": 3000,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0323,
+        "fair_prob": 0.041,
+        "n_books": 3,
+        "two_sided": false,
+        "ev_per_dollar": 9.31,
+        "edge_vs_fair": 0.2916
+      }
+    },
+    {
+      "player_id": "00-0040129",
+      "name": "Emeka Egbuka",
+      "position": "WR",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.40233,
+      "lambda_rush": 0.03618,
+      "lambda_rec": 0.36615,
+      "prob": 0.33124,
+      "expected_tds": 0.4023,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.0225,
+        "rec": 0.2369
+      },
+      "usage": {
+        "carries": 4.8,
+        "goal_line_carries": 0.6,
+        "targets": 135.8,
+        "red_zone_targets": 16.0,
+        "prior_rush_tds": 1.0,
+        "prior_rec_tds": 5.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": 202,
+      "odds": null
+    },
+    {
+      "player_id": "00-0037005",
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.32422,
+      "lambda_rush": 0.0342,
+      "lambda_rec": 0.29002,
+      "prob": 0.27691,
+      "expected_tds": 0.3242,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0254,
+        "rec": 0.0956
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 58.2,
+        "red_zone_targets": 11.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 4.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 261,
+      "odds": {
+        "best_price_decimal": 46.0,
+        "best_price_american": 4500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0217,
+        "fair_prob": 0.0363,
+        "n_books": 3,
+        "two_sided": false,
+        "ev_per_dollar": 11.7379,
+        "edge_vs_fair": 0.2406
+      }
+    },
+    {
+      "player_id": "00-0038951",
+      "name": "Sean Tucker",
+      "position": "RB",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.27951,
+      "lambda_rush": 0.24327,
+      "lambda_rec": 0.03624,
+      "prob": 0.24385,
+      "expected_tds": 0.2795,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.1512,
+        "rec": 0.0234
+      },
+      "usage": {
+        "carries": 66.6,
+        "goal_line_carries": 9.6,
+        "targets": 6.6,
+        "red_zone_targets": 1.7999999999999998,
+        "prior_rush_tds": 6.2,
+        "prior_rec_tds": 0.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": 310,
+      "odds": {
+        "best_price_decimal": 29.0,
+        "best_price_american": 2800,
+        "best_book": "BetRivers",
+        "implied_prob": 0.0345,
+        "fair_prob": 0.041,
+        "n_books": 4,
+        "two_sided": false,
+        "ev_per_dollar": 6.0716,
+        "edge_vs_fair": 0.2028
+      }
+    },
+    {
+      "player_id": "00-0037614",
+      "name": "John Metchie III",
+      "position": "WR",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "medium",
+      "rookie": false,
+      "changed_teams": true,
+      "lambda": 0.26497,
+      "lambda_rush": 0.03322,
+      "lambda_rec": 0.23175,
+      "prob": 0.23277,
+      "expected_tds": 0.265,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0247,
+        "rec": 0.0764
+      },
+      "usage": {
+        "carries": 1.7999999999999998,
+        "goal_line_carries": 0.0,
+        "targets": 55.8,
+        "red_zone_targets": 6.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 2.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 330,
+      "odds": {
+        "best_price_decimal": 66.0,
+        "best_price_american": 6500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0152,
+        "fair_prob": 0.0262,
+        "n_books": 3,
+        "two_sided": false,
+        "ev_per_dollar": 14.3628,
+        "edge_vs_fair": 0.2066
+      }
+    },
+    {
+      "player_id": "00-0038129",
+      "name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.22976,
+      "lambda_rush": 0.03583,
+      "lambda_rec": 0.19392,
+      "prob": 0.20527,
+      "expected_tds": 0.2298,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.0223,
+        "rec": 0.1254
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 90.19999999999999,
+        "red_zone_targets": 10.2,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": 387,
+      "odds": {
+        "best_price_decimal": 9.5,
+        "best_price_american": 850,
+        "best_book": "FanDuel",
+        "implied_prob": 0.1053,
+        "fair_prob": 0.1086,
+        "n_books": 4,
+        "two_sided": false,
+        "ev_per_dollar": 0.9501,
+        "edge_vs_fair": 0.0967
+      }
+    },
+    {
+      "player_id": "00-0039342",
+      "name": "Xavier Legette",
+      "position": "WR",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.22668,
+      "lambda_rush": 0.03382,
+      "lambda_rec": 0.19286,
+      "prob": 0.20282,
+      "expected_tds": 0.2267,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0251,
+        "rec": 0.0636
+      },
+      "usage": {
+        "carries": 0.6,
+        "goal_line_carries": 0.0,
+        "targets": 44.4,
+        "red_zone_targets": 8.2,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 1.7999999999999998
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 393,
+      "odds": {
+        "best_price_decimal": 71.0,
+        "best_price_american": 7000,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0141,
+        "fair_prob": 0.0155,
+        "n_books": 3,
+        "two_sided": false,
+        "ev_per_dollar": 13.4002,
+        "edge_vs_fair": 0.1874
+      }
+    },
+    {
+      "player_id": "00-0033921",
+      "name": "Chris Godwin Jr.",
+      "position": "WR",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.203,
+      "lambda_rush": 0.03409,
+      "lambda_rec": 0.16891,
+      "prob": 0.18372,
+      "expected_tds": 0.203,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.0212,
+        "rec": 0.1093
+      },
+      "usage": {
+        "carries": 4.0,
+        "goal_line_carries": 0.0,
+        "targets": 72.2,
+        "red_zone_targets": 8.8,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 1.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": 444,
+      "odds": null
+    },
+    {
+      "player_id": "00-0040187",
+      "name": "Mitchell Evans",
+      "position": "TE",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.19977,
+      "lambda_rush": 0.03331,
+      "lambda_rec": 0.16647,
+      "prob": 0.18108,
+      "expected_tds": 0.1998,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0248,
+        "rec": 0.0549
+      },
+      "usage": {
+        "carries": 1.6,
+        "goal_line_carries": 0.0,
+        "targets": 35.0,
+        "red_zone_targets": 6.4,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 2.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 452,
+      "odds": null
+    },
+    {
+      "player_id": "00-0040237",
+      "name": "Tez Johnson",
+      "position": "WR",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.19946,
+      "lambda_rush": 0.03409,
+      "lambda_rec": 0.16537,
+      "prob": 0.18083,
+      "expected_tds": 0.1995,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.0212,
+        "rec": 0.107
+      },
+      "usage": {
+        "carries": 7.2,
+        "goal_line_carries": 0.0,
+        "targets": 49.4,
+        "red_zone_targets": 7.2,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 4.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": 453,
+      "odds": {
+        "best_price_decimal": 14.0,
+        "best_price_american": 1300,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0714,
+        "fair_prob": 0.0726,
+        "n_books": 4,
+        "two_sided": false,
+        "ev_per_dollar": 1.5316,
+        "edge_vs_fair": 0.1083
+      }
+    },
+    {
+      "player_id": "00-0041048",
+      "name": "Ted Hurst III",
+      "position": "WR",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "low",
+      "rookie": true,
+      "changed_teams": false,
+      "lambda": 0.14812,
+      "lambda_rush": 0.03583,
+      "lambda_rec": 0.11229,
+      "prob": 0.13768,
+      "expected_tds": 0.1481,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.0223,
+        "rec": 0.0726
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 32.0,
+        "red_zone_targets": 6.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 3.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": 626,
+      "odds": {
+        "best_price_decimal": 9.0,
+        "best_price_american": 800,
+        "best_book": "FanDuel",
+        "implied_prob": 0.1111,
+        "fair_prob": 0.125,
+        "n_books": 4,
+        "two_sided": false,
+        "ev_per_dollar": 0.2391,
+        "edge_vs_fair": 0.0127
+      }
+    },
+    {
+      "player_id": "00-0039356",
+      "name": "Ja'Tavion Sanders",
+      "position": "TE",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.12914,
+      "lambda_rush": 0.0342,
+      "lambda_rec": 0.09494,
+      "prob": 0.12115,
+      "expected_tds": 0.1291,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0254,
+        "rec": 0.0313
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 20.4,
+        "red_zone_targets": 6.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 725,
+      "odds": {
+        "best_price_decimal": 71.0,
+        "best_price_american": 7000,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0141,
+        "fair_prob": 0.0144,
+        "n_books": 2,
+        "two_sided": false,
+        "ev_per_dollar": 7.6016,
+        "edge_vs_fair": 0.1068
+      }
+    },
+    {
+      "player_id": "00-0038840",
+      "name": "Brycen Tremayne",
+      "position": "WR",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.12023,
+      "lambda_rush": 0.0342,
+      "lambda_rec": 0.08603,
+      "prob": 0.11328,
+      "expected_tds": 0.1202,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0254,
+        "rec": 0.0284
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 23.799999999999997,
+        "red_zone_targets": 1.6,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 783,
+      "odds": {
+        "best_price_decimal": 56.0,
+        "best_price_american": 5500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0179,
+        "fair_prob": 0.0185,
+        "n_books": 3,
+        "two_sided": false,
+        "ev_per_dollar": 5.3437,
+        "edge_vs_fair": 0.0948
+      }
+    },
+    {
+      "player_id": "00-0040644",
+      "name": "Trevor Etienne",
+      "position": "RB",
+      "team": "CAR",
+      "opponent": "TB",
+      "home": false,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.11985,
+      "lambda_rush": 0.06526,
+      "lambda_rec": 0.05459,
+      "prob": 0.11295,
+      "expected_tds": 0.1199,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.588,
+      "team_expected_rec_tds": 2.912,
+      "shares": {
+        "rush": 0.0485,
+        "rec": 0.018
+      },
+      "usage": {
+        "carries": 31.0,
+        "goal_line_carries": 0.6,
+        "targets": 6.8,
+        "red_zone_targets": 0.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 41.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.353,
+          "observed": 0.3361,
+          "n_tds": 48.8
+        },
+        "opp_rush": {
+          "value": 0.8465,
+          "per_game": 0.723,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 1.0418,
+          "per_game": 1.584,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": -13.5,
+          "implied_team_runs": 41.0
+        }
+      },
+      "break_even_american": 785,
+      "odds": {
+        "best_price_decimal": 29.0,
+        "best_price_american": 2800,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0345,
+        "fair_prob": 0.044,
+        "n_books": 2,
+        "two_sided": false,
+        "ev_per_dollar": 2.2755,
+        "edge_vs_fair": 0.0689
+      }
+    },
+    {
+      "player_id": "00-0034855",
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "team": "TB",
+      "opponent": "CAR",
+      "home": true,
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "week": 12,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.11841,
+      "lambda_rush": 0.11841,
+      "lambda_rec": 0.0,
+      "prob": 0.11167,
+      "expected_tds": 0.1184,
+      "team_expected_off_tds": 2.988,
+      "team_expected_rush_tds": 1.287,
+      "team_expected_rec_tds": 1.702,
+      "shares": {
+        "rush": 0.0736,
+        "rec": 0.0
+      },
+      "usage": {
+        "carries": 50.2,
+        "goal_line_carries": 2.6,
+        "targets": 0.0,
+        "red_zone_targets": 0.0,
+        "prior_rush_tds": 1.6,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.9883,
+          "implied_points": 27.5,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4306,
+          "observed": 0.4562,
+          "n_tds": 43.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.386,
+          "n_games": 20.2
+        },
+        "opp_rec": {
+          "value": 0.9085,
+          "per_game": 1.287,
+          "n_games": 20.2
+        },
+        "game_line": {
+          "total": 68.5,
+          "spread": 13.5,
+          "implied_team_runs": 27.5
+        }
+      },
+      "break_even_american": 795,
+      "odds": {
+        "best_price_decimal": 15.0,
+        "best_price_american": 1400,
+        "best_book": "BetRivers",
+        "implied_prob": 0.0667,
+        "fair_prob": 0.0822,
+        "n_books": 4,
+        "two_sided": false,
+        "ev_per_dollar": 0.6751,
+        "edge_vs_fair": 0.0295
+      }
+    }
+  ]
+}
