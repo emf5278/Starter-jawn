@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T13:35:06+00:00",
+  "generated_at": "2026-12-08T02:54:45+00:00",
   "date": "2026-12-07",
   "season": 2026,
   "week": 13,
   "model_version": "td-0.1.0",
   "n_games": 1,
   "n_games_today": 1,
-  "window": "all",
-  "window_label": "all games",
+  "window": "late",
+  "window_label": "late games (4pm ET and later)",
   "n_players_scored": 29,
   "odds_available": true,
   "game_lines_available": true,
@@ -53,14 +53,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.72557,
-      "lambda_rush": 0.0284,
-      "lambda_rec": 0.69718,
-      "prob": 0.51595,
-      "expected_tds": 0.7256,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 1.29546,
+      "lambda_rush": 0.0507,
+      "lambda_rec": 1.24476,
+      "prob": 0.72623,
+      "expected_tds": 1.2955,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0243,
         "rec": 0.3521
@@ -75,8 +75,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -95,95 +95,22 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": -107,
+      "break_even_american": -265,
       "odds": {
-        "best_price_decimal": 1.57,
-        "best_price_american": -175,
-        "best_book": "BetMGM",
-        "implied_prob": 0.6369,
-        "fair_prob": 0.6106,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.19,
-        "edge_vs_fair": -0.0947
-      }
-    },
-    {
-      "player_id": "00-0036997",
-      "name": "Javonte Williams",
-      "position": "RB",
-      "team": "DAL",
-      "opponent": "SEA",
-      "home": false,
-      "game_id": "2026_13_DAL_SEA",
-      "kickoff_utc": "2026-12-08T01:15:00+00:00",
-      "week": 13,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.51709,
-      "lambda_rush": 0.41283,
-      "lambda_rec": 0.10427,
-      "prob": 0.40375,
-      "expected_tds": 0.5171,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.9,
-      "team_expected_rec_tds": 1.465,
-      "shares": {
-        "rush": 0.5734,
-        "rec": 0.0874
-      },
-      "usage": {
-        "carries": 368.2,
-        "goal_line_carries": 39.0,
-        "targets": 66.6,
-        "red_zone_targets": 14.2,
-        "prior_rush_tds": 18.6,
-        "prior_rec_tds": 4.2
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3806,
-          "observed": 0.3787,
-          "n_tds": 73.4
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.632,
-          "n_games": 21.2
-        },
-        "opp_rec": {
-          "value": 0.8149,
-          "per_game": 1.085,
-          "n_games": 21.2
-        },
-        "game_line": {
-          "total": 51.5,
-          "spread": 6.5,
-          "implied_team_runs": 22.5
-        }
-      },
-      "break_even_american": 148,
-      "odds": {
-        "best_price_decimal": 1.74,
-        "best_price_american": -135,
+        "best_price_decimal": 3.3,
+        "best_price_american": 230,
         "best_book": "DraftKings",
-        "implied_prob": 0.5747,
-        "fair_prob": 0.5486,
-        "n_books": 6,
+        "implied_prob": 0.303,
+        "fair_prob": 0.2948,
+        "n_books": 4,
         "two_sided": false,
-        "ev_per_dollar": -0.2975,
-        "edge_vs_fair": -0.1448
+        "ev_per_dollar": 1.3966,
+        "edge_vs_fair": 0.4314
       }
     },
     {
@@ -199,14 +126,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.40212,
-      "lambda_rush": 0.33765,
-      "lambda_rec": 0.06447,
-      "prob": 0.3311,
-      "expected_tds": 0.4021,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.71795,
+      "lambda_rush": 0.60284,
+      "lambda_rec": 0.11511,
+      "prob": 0.51225,
+      "expected_tds": 0.718,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.2893,
         "rec": 0.0326
@@ -221,8 +148,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -241,22 +168,22 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 202,
+      "break_even_american": -105,
       "odds": {
-        "best_price_decimal": 4.5,
-        "best_price_american": 350,
-        "best_book": "BetMGM",
-        "implied_prob": 0.2222,
-        "fair_prob": 0.236,
-        "n_books": 6,
+        "best_price_decimal": 3.2,
+        "best_price_american": 220,
+        "best_book": "FanDuel",
+        "implied_prob": 0.3125,
+        "fair_prob": 0.2948,
+        "n_books": 4,
         "two_sided": false,
-        "ev_per_dollar": 0.4899,
-        "edge_vs_fair": 0.0951
+        "ev_per_dollar": 0.6392,
+        "edge_vs_fair": 0.2174
       }
     },
     {
@@ -272,14 +199,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.40102,
-      "lambda_rush": 0.33856,
-      "lambda_rec": 0.06246,
-      "prob": 0.33037,
-      "expected_tds": 0.401,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.716,
+      "lambda_rush": 0.60448,
+      "lambda_rec": 0.11152,
+      "prob": 0.5113,
+      "expected_tds": 0.716,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.29,
         "rec": 0.0315
@@ -294,8 +221,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -314,23 +241,13 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 203,
-      "odds": {
-        "best_price_decimal": 1.53,
-        "best_price_american": -189,
-        "best_book": "DraftKings",
-        "implied_prob": 0.6536,
-        "fair_prob": 0.6227,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.4945,
-        "edge_vs_fair": -0.2923
-      }
+      "break_even_american": -105,
+      "odds": null
     },
     {
       "player_id": "00-0039793",
@@ -345,14 +262,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.33502,
-      "lambda_rush": 0.05027,
-      "lambda_rec": 0.28475,
-      "prob": 0.28467,
-      "expected_tds": 0.335,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.59815,
+      "lambda_rush": 0.08975,
+      "lambda_rec": 0.5084,
+      "prob": 0.45017,
+      "expected_tds": 0.5982,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0431,
         "rec": 0.1438
@@ -367,8 +284,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -387,96 +304,13 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 251,
-      "odds": {
-        "best_price_decimal": 3.1,
-        "best_price_american": 210,
-        "best_book": "DraftKings",
-        "implied_prob": 0.3226,
-        "fair_prob": 0.3199,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.1175,
-        "edge_vs_fair": -0.0352
-      }
-    },
-    {
-      "player_id": "00-0036358",
-      "name": "CeeDee Lamb",
-      "position": "WR",
-      "team": "DAL",
-      "opponent": "SEA",
-      "home": false,
-      "game_id": "2026_13_DAL_SEA",
-      "kickoff_utc": "2026-12-08T01:15:00+00:00",
-      "week": 13,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.31291,
-      "lambda_rush": 0.01705,
-      "lambda_rec": 0.29587,
-      "prob": 0.26869,
-      "expected_tds": 0.3129,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.9,
-      "team_expected_rec_tds": 1.465,
-      "shares": {
-        "rush": 0.0237,
-        "rec": 0.2479
-      },
-      "usage": {
-        "carries": 2.6,
-        "goal_line_carries": 0.0,
-        "targets": 215.2,
-        "red_zone_targets": 36.2,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 10.8
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3806,
-          "observed": 0.3787,
-          "n_tds": 73.4
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.632,
-          "n_games": 21.2
-        },
-        "opp_rec": {
-          "value": 0.8149,
-          "per_game": 1.085,
-          "n_games": 21.2
-        },
-        "game_line": {
-          "total": 51.5,
-          "spread": 6.5,
-          "implied_team_runs": 22.5
-        }
-      },
-      "break_even_american": 272,
-      "odds": {
-        "best_price_decimal": 2.2,
-        "best_price_american": 120,
-        "best_book": "BetMGM",
-        "implied_prob": 0.4545,
-        "fair_prob": 0.4671,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.4089,
-        "edge_vs_fair": -0.1984
-      }
+      "break_even_american": 122,
+      "odds": null
     },
     {
       "player_id": "00-0033908",
@@ -491,14 +325,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.30217,
-      "lambda_rush": 0.02988,
-      "lambda_rec": 0.27229,
-      "prob": 0.26079,
-      "expected_tds": 0.3022,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.5395,
+      "lambda_rush": 0.05335,
+      "lambda_rec": 0.48615,
+      "prob": 0.41696,
+      "expected_tds": 0.5395,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0256,
         "rec": 0.1375
@@ -513,8 +347,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -533,28 +367,28 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 283,
+      "break_even_american": 140,
       "odds": {
-        "best_price_decimal": 3.9,
-        "best_price_american": 290,
-        "best_book": "BetMGM",
-        "implied_prob": 0.2564,
-        "fair_prob": 0.2695,
-        "n_books": 6,
+        "best_price_decimal": 9.0,
+        "best_price_american": 800,
+        "best_book": "DraftKings",
+        "implied_prob": 0.1111,
+        "fair_prob": 0.1048,
+        "n_books": 4,
         "two_sided": false,
-        "ev_per_dollar": 0.0171,
-        "edge_vs_fair": -0.0088
+        "ev_per_dollar": 2.7526,
+        "edge_vs_fair": 0.3121
       }
     },
     {
-      "player_id": "00-0037247",
-      "name": "George Pickens",
-      "position": "WR",
+      "player_id": "00-0036997",
+      "name": "Javonte Williams",
+      "position": "RB",
       "team": "DAL",
       "opponent": "SEA",
       "home": false,
@@ -564,30 +398,30 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.28462,
-      "lambda_rush": 0.01741,
-      "lambda_rec": 0.26721,
-      "prob": 0.2477,
-      "expected_tds": 0.2846,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.9,
-      "team_expected_rec_tds": 1.465,
+      "lambda": 0.47943,
+      "lambda_rush": 0.38276,
+      "lambda_rec": 0.09667,
+      "prob": 0.38087,
+      "expected_tds": 0.4794,
+      "team_expected_off_tds": 2.192,
+      "team_expected_rush_tds": 0.834,
+      "team_expected_rec_tds": 1.358,
       "shares": {
-        "rush": 0.0242,
-        "rec": 0.2239
+        "rush": 0.5734,
+        "rec": 0.0874
       },
       "usage": {
-        "carries": 1.0,
-        "goal_line_carries": 0.0,
-        "targets": 183.8,
-        "red_zone_targets": 27.4,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 11.399999999999999
+        "carries": 368.2,
+        "goal_line_carries": 39.0,
+        "targets": 66.6,
+        "red_zone_targets": 14.2,
+        "prior_rush_tds": 18.6,
+        "prior_rec_tds": 4.2
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
+          "value": 2.1922,
+          "implied_points": 21.12,
           "source": "game line"
         },
         "team_rush_split": {
@@ -606,22 +440,22 @@
           "n_games": 21.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 6.5,
-          "implied_team_runs": 22.5
+          "total": 64.8,
+          "spread": 22.5,
+          "implied_team_runs": 21.12
         }
       },
-      "break_even_american": 304,
+      "break_even_american": 163,
       "odds": {
-        "best_price_decimal": 2.75,
-        "best_price_american": 175,
-        "best_book": "BetMGM",
-        "implied_prob": 0.3636,
-        "fair_prob": 0.3628,
-        "n_books": 6,
+        "best_price_decimal": 2.95,
+        "best_price_american": 195,
+        "best_book": "FanDuel",
+        "implied_prob": 0.339,
+        "fair_prob": 0.331,
+        "n_books": 5,
         "two_sided": false,
-        "ev_per_dollar": -0.3188,
-        "edge_vs_fair": -0.1151
+        "ev_per_dollar": 0.1236,
+        "edge_vs_fair": 0.0499
       }
     },
     {
@@ -637,14 +471,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.25217,
-      "lambda_rush": 0.02887,
-      "lambda_rec": 0.2233,
-      "prob": 0.22289,
-      "expected_tds": 0.2522,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.45024,
+      "lambda_rush": 0.05154,
+      "lambda_rec": 0.39869,
+      "prob": 0.36252,
+      "expected_tds": 0.4502,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0247,
         "rec": 0.1128
@@ -659,8 +493,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -679,28 +513,28 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 349,
+      "break_even_american": 176,
       "odds": {
-        "best_price_decimal": 3.7,
-        "best_price_american": 270,
+        "best_price_decimal": 10.0,
+        "best_price_american": 900,
         "best_book": "DraftKings",
-        "implied_prob": 0.2703,
-        "fair_prob": 0.2621,
-        "n_books": 6,
+        "implied_prob": 0.1,
+        "fair_prob": 0.0993,
+        "n_books": 4,
         "two_sided": false,
-        "ev_per_dollar": -0.1753,
-        "edge_vs_fair": -0.0392
+        "ev_per_dollar": 2.6252,
+        "edge_vs_fair": 0.2632
       }
     },
     {
-      "player_id": "00-0038041",
-      "name": "Jake Ferguson",
-      "position": "TE",
+      "player_id": "00-0036358",
+      "name": "CeeDee Lamb",
+      "position": "WR",
       "team": "DAL",
       "opponent": "SEA",
       "home": false,
@@ -710,30 +544,30 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.1765,
-      "lambda_rush": 0.01752,
-      "lambda_rec": 0.15898,
-      "prob": 0.1618,
-      "expected_tds": 0.1765,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.9,
-      "team_expected_rec_tds": 1.465,
+      "lambda": 0.29012,
+      "lambda_rush": 0.0158,
+      "lambda_rec": 0.27432,
+      "prob": 0.25183,
+      "expected_tds": 0.2901,
+      "team_expected_off_tds": 2.192,
+      "team_expected_rush_tds": 0.834,
+      "team_expected_rec_tds": 1.358,
       "shares": {
-        "rush": 0.0243,
-        "rec": 0.1332
+        "rush": 0.0237,
+        "rec": 0.2479
       },
       "usage": {
-        "carries": 0.6,
+        "carries": 2.6,
         "goal_line_carries": 0.0,
-        "targets": 88.8,
-        "red_zone_targets": 21.0,
+        "targets": 215.2,
+        "red_zone_targets": 36.2,
         "prior_rush_tds": 0.0,
-        "prior_rec_tds": 8.8
+        "prior_rec_tds": 10.8
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
+          "value": 2.1922,
+          "implied_points": 21.12,
           "source": "game line"
         },
         "team_rush_split": {
@@ -752,12 +586,12 @@
           "n_games": 21.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 6.5,
-          "implied_team_runs": 22.5
+          "total": 64.8,
+          "spread": 22.5,
+          "implied_team_runs": 21.12
         }
       },
-      "break_even_american": 518,
+      "break_even_american": 297,
       "odds": null
     },
     {
@@ -773,14 +607,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.15871,
-      "lambda_rush": 0.02988,
-      "lambda_rec": 0.12883,
-      "prob": 0.14676,
-      "expected_tds": 0.1587,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.28337,
+      "lambda_rush": 0.05335,
+      "lambda_rec": 0.23003,
+      "prob": 0.24676,
+      "expected_tds": 0.2834,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0256,
         "rec": 0.0651
@@ -795,8 +629,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -815,27 +649,27 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 581,
+      "break_even_american": 305,
       "odds": {
-        "best_price_decimal": 8.5,
-        "best_price_american": 750,
+        "best_price_decimal": 23.0,
+        "best_price_american": 2200,
         "best_book": "DraftKings",
-        "implied_prob": 0.1176,
-        "fair_prob": 0.1219,
-        "n_books": 6,
+        "implied_prob": 0.0435,
+        "fair_prob": 0.0449,
+        "n_books": 4,
         "two_sided": false,
-        "ev_per_dollar": 0.2475,
-        "edge_vs_fair": 0.0249
+        "ev_per_dollar": 4.6755,
+        "edge_vs_fair": 0.2018
       }
     },
     {
-      "player_id": "00-0039410",
-      "name": "Ryan Flournoy",
+      "player_id": "00-0037247",
+      "name": "George Pickens",
       "position": "WR",
       "team": "DAL",
       "opponent": "SEA",
@@ -846,30 +680,30 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.15453,
-      "lambda_rush": 0.01693,
-      "lambda_rec": 0.1376,
-      "prob": 0.14318,
-      "expected_tds": 0.1545,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.9,
-      "team_expected_rec_tds": 1.465,
+      "lambda": 0.26389,
+      "lambda_rush": 0.01614,
+      "lambda_rec": 0.24775,
+      "prob": 0.23194,
+      "expected_tds": 0.2639,
+      "team_expected_off_tds": 2.192,
+      "team_expected_rush_tds": 0.834,
+      "team_expected_rec_tds": 1.358,
       "shares": {
-        "rush": 0.0235,
-        "rec": 0.1153
+        "rush": 0.0242,
+        "rec": 0.2239
       },
       "usage": {
-        "carries": 3.4,
+        "carries": 1.0,
         "goal_line_carries": 0.0,
-        "targets": 89.6,
-        "red_zone_targets": 18.2,
+        "targets": 183.8,
+        "red_zone_targets": 27.4,
         "prior_rush_tds": 0.0,
-        "prior_rec_tds": 5.4
+        "prior_rec_tds": 11.399999999999999
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
+          "value": 2.1922,
+          "implied_points": 21.12,
           "source": "game line"
         },
         "team_rush_split": {
@@ -888,22 +722,22 @@
           "n_games": 21.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 6.5,
-          "implied_team_runs": 22.5
+          "total": 64.8,
+          "spread": 22.5,
+          "implied_team_runs": 21.12
         }
       },
-      "break_even_american": 598,
+      "break_even_american": 331,
       "odds": {
-        "best_price_decimal": 5.0,
-        "best_price_american": 400,
-        "best_book": "DraftKings",
-        "implied_prob": 0.2,
-        "fair_prob": 0.1906,
-        "n_books": 6,
+        "best_price_decimal": 4.1,
+        "best_price_american": 310,
+        "best_book": "FanDuel",
+        "implied_prob": 0.2439,
+        "fair_prob": 0.2358,
+        "n_books": 5,
         "two_sided": false,
-        "ev_per_dollar": -0.2841,
-        "edge_vs_fair": -0.0474
+        "ev_per_dollar": -0.049,
+        "edge_vs_fair": -0.0039
       }
     },
     {
@@ -919,14 +753,14 @@
       "confidence": "low",
       "rookie": true,
       "changed_teams": false,
-      "lambda": 0.14233,
-      "lambda_rush": 0.09548,
-      "lambda_rec": 0.04685,
-      "prob": 0.13266,
-      "expected_tds": 0.1423,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.25411,
+      "lambda_rush": 0.17047,
+      "lambda_rec": 0.08365,
+      "prob": 0.2244,
+      "expected_tds": 0.2541,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0818,
         "rec": 0.0237
@@ -941,8 +775,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -961,18 +795,18 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 654,
+      "break_even_american": 346,
       "odds": null
     },
     {
-      "player_id": "00-0033077",
-      "name": "Dak Prescott",
-      "position": "QB",
+      "player_id": "00-0038041",
+      "name": "Jake Ferguson",
+      "position": "TE",
       "team": "DAL",
       "opponent": "SEA",
       "home": false,
@@ -982,30 +816,30 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.09401,
-      "lambda_rush": 0.09401,
-      "lambda_rec": 0.0,
-      "prob": 0.08973,
-      "expected_tds": 0.094,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.9,
-      "team_expected_rec_tds": 1.465,
+      "lambda": 0.16365,
+      "lambda_rush": 0.01625,
+      "lambda_rec": 0.1474,
+      "prob": 0.15096,
+      "expected_tds": 0.1636,
+      "team_expected_off_tds": 2.192,
+      "team_expected_rush_tds": 0.834,
+      "team_expected_rec_tds": 1.358,
       "shares": {
-        "rush": 0.1306,
-        "rec": 0.0
+        "rush": 0.0243,
+        "rec": 0.1332
       },
       "usage": {
-        "carries": 55.2,
-        "goal_line_carries": 8.4,
-        "targets": 0.0,
-        "red_zone_targets": 0.0,
-        "prior_rush_tds": 4.2,
-        "prior_rec_tds": 0.0
+        "carries": 0.6,
+        "goal_line_carries": 0.0,
+        "targets": 88.8,
+        "red_zone_targets": 21.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 8.8
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
+          "value": 2.1922,
+          "implied_points": 21.12,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1024,23 +858,13 @@
           "n_games": 21.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 6.5,
-          "implied_team_runs": 22.5
+          "total": 64.8,
+          "spread": 22.5,
+          "implied_team_runs": 21.12
         }
       },
-      "break_even_american": 1014,
-      "odds": {
-        "best_price_decimal": 8.0,
-        "best_price_american": 700,
-        "best_book": "DraftKings",
-        "implied_prob": 0.125,
-        "fair_prob": 0.1219,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.2822,
-        "edge_vs_fair": -0.0321
-      }
+      "break_even_american": 562,
+      "odds": null
     },
     {
       "player_id": "00-0033576",
@@ -1055,14 +879,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.08031,
-      "lambda_rush": 0.02988,
-      "lambda_rec": 0.05043,
-      "prob": 0.07717,
-      "expected_tds": 0.0803,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.14339,
+      "lambda_rush": 0.05335,
+      "lambda_rec": 0.09004,
+      "prob": 0.13358,
+      "expected_tds": 0.1434,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0256,
         "rec": 0.0255
@@ -1077,8 +901,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1097,27 +921,27 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 1196,
+      "break_even_american": 649,
       "odds": {
-        "best_price_decimal": 13.0,
-        "best_price_american": 1200,
+        "best_price_decimal": 31.0,
+        "best_price_american": 3000,
         "best_book": "FanDuel",
-        "implied_prob": 0.0769,
-        "fair_prob": 0.0786,
-        "n_books": 6,
+        "implied_prob": 0.0323,
+        "fair_prob": 0.0334,
+        "n_books": 4,
         "two_sided": false,
-        "ev_per_dollar": 0.0032,
-        "edge_vs_fair": -0.0014
+        "ev_per_dollar": 3.141,
+        "edge_vs_fair": 0.1002
       }
     },
     {
-      "player_id": "00-0037801",
-      "name": "KaVontae Turpin",
+      "player_id": "00-0039410",
+      "name": "Ryan Flournoy",
       "position": "WR",
       "team": "DAL",
       "opponent": "SEA",
@@ -1128,93 +952,30 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.07448,
-      "lambda_rush": 0.01922,
-      "lambda_rec": 0.05526,
-      "prob": 0.07177,
-      "expected_tds": 0.0745,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.9,
-      "team_expected_rec_tds": 1.465,
+      "lambda": 0.14327,
+      "lambda_rush": 0.0157,
+      "lambda_rec": 0.12758,
+      "prob": 0.13348,
+      "expected_tds": 0.1433,
+      "team_expected_off_tds": 2.192,
+      "team_expected_rush_tds": 0.834,
+      "team_expected_rec_tds": 1.358,
       "shares": {
-        "rush": 0.0267,
-        "rec": 0.0463
+        "rush": 0.0235,
+        "rec": 0.1153
       },
       "usage": {
-        "carries": 16.2,
+        "carries": 3.4,
         "goal_line_carries": 0.0,
-        "targets": 36.8,
-        "red_zone_targets": 4.0,
-        "prior_rush_tds": 2.0,
-        "prior_rec_tds": 2.2
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3806,
-          "observed": 0.3787,
-          "n_tds": 73.4
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.632,
-          "n_games": 21.2
-        },
-        "opp_rec": {
-          "value": 0.8149,
-          "per_game": 1.085,
-          "n_games": 21.2
-        },
-        "game_line": {
-          "total": 51.5,
-          "spread": 6.5,
-          "implied_team_runs": 22.5
-        }
-      },
-      "break_even_american": 1293,
-      "odds": null
-    },
-    {
-      "player_id": "00-0039530",
-      "name": "Brevyn Spann-Ford",
-      "position": "TE",
-      "team": "DAL",
-      "opponent": "SEA",
-      "home": false,
-      "game_id": "2026_13_DAL_SEA",
-      "kickoff_utc": "2026-12-08T01:15:00+00:00",
-      "week": 13,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.06844,
-      "lambda_rush": 0.01772,
-      "lambda_rec": 0.05072,
-      "prob": 0.06615,
-      "expected_tds": 0.0684,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.9,
-      "team_expected_rec_tds": 1.465,
-      "shares": {
-        "rush": 0.0246,
-        "rec": 0.0425
-      },
-      "usage": {
-        "carries": 0.0,
-        "goal_line_carries": 0.0,
-        "targets": 34.8,
-        "red_zone_targets": 5.2,
+        "targets": 89.6,
+        "red_zone_targets": 18.2,
         "prior_rush_tds": 0.0,
-        "prior_rec_tds": 1.6
+        "prior_rec_tds": 5.4
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
+          "value": 2.1922,
+          "implied_points": 21.12,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1233,22 +994,22 @@
           "n_games": 21.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 6.5,
-          "implied_team_runs": 22.5
+          "total": 64.8,
+          "spread": 22.5,
+          "implied_team_runs": 21.12
         }
       },
-      "break_even_american": 1412,
+      "break_even_american": 649,
       "odds": {
-        "best_price_decimal": 7.0,
-        "best_price_american": 600,
+        "best_price_decimal": 6.75,
+        "best_price_american": 575,
         "best_book": "BetMGM",
-        "implied_prob": 0.1429,
-        "fair_prob": 0.1599,
-        "n_books": 6,
+        "implied_prob": 0.1481,
+        "fair_prob": 0.1572,
+        "n_books": 5,
         "two_sided": false,
-        "ev_per_dollar": -0.5369,
-        "edge_vs_fair": -0.0938
+        "ev_per_dollar": -0.099,
+        "edge_vs_fair": -0.0238
       }
     },
     {
@@ -1264,14 +1025,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.06794,
-      "lambda_rush": 0.02988,
-      "lambda_rec": 0.03806,
-      "prob": 0.06568,
-      "expected_tds": 0.0679,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.1213,
+      "lambda_rush": 0.05335,
+      "lambda_rec": 0.06795,
+      "prob": 0.11423,
+      "expected_tds": 0.1213,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0256,
         "rec": 0.0192
@@ -1286,8 +1047,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1306,12 +1067,12 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 1423,
+      "break_even_american": 775,
       "odds": null
     },
     {
@@ -1327,14 +1088,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.0675,
-      "lambda_rush": 0.02988,
-      "lambda_rec": 0.03762,
-      "prob": 0.06527,
-      "expected_tds": 0.0675,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.12052,
+      "lambda_rush": 0.05335,
+      "lambda_rec": 0.06717,
+      "prob": 0.11354,
+      "expected_tds": 0.1205,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0256,
         "rec": 0.019
@@ -1349,8 +1110,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1369,22 +1130,22 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 1432,
+      "break_even_american": 781,
       "odds": {
-        "best_price_decimal": 25.0,
-        "best_price_american": 2400,
-        "best_book": "BetRivers",
-        "implied_prob": 0.04,
-        "fair_prob": 0.0449,
-        "n_books": 6,
+        "best_price_decimal": 51.0,
+        "best_price_american": 5000,
+        "best_book": "FanDuel",
+        "implied_prob": 0.0196,
+        "fair_prob": 0.0208,
+        "n_books": 4,
         "two_sided": false,
-        "ev_per_dollar": 0.6317,
-        "edge_vs_fair": 0.0203
+        "ev_per_dollar": 4.7905,
+        "edge_vs_fair": 0.0928
       }
     },
     {
@@ -1400,14 +1161,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.06689,
-      "lambda_rush": 0.02958,
-      "lambda_rec": 0.03731,
-      "prob": 0.0647,
-      "expected_tds": 0.0669,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 0.934,
-      "team_expected_rec_tds": 1.587,
+      "lambda": 0.11943,
+      "lambda_rush": 0.05282,
+      "lambda_rec": 0.06661,
+      "prob": 0.11257,
+      "expected_tds": 0.1194,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
       "shares": {
         "rush": 0.0253,
         "rec": 0.0188
@@ -1422,8 +1183,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 4.5,
+          "implied_points": 43.62,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1442,23 +1203,232 @@
           "n_games": 22.2
         },
         "game_line": {
-          "total": 40.5,
-          "spread": -7.0,
-          "implied_team_runs": 23.75
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
         }
       },
-      "break_even_american": 1446,
+      "break_even_american": 788,
       "odds": {
-        "best_price_decimal": 11.0,
-        "best_price_american": 1000,
-        "best_book": "BetMGM",
-        "implied_prob": 0.0909,
-        "fair_prob": 0.1079,
-        "n_books": 6,
+        "best_price_decimal": 16.0,
+        "best_price_american": 1500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0625,
+        "fair_prob": 0.0609,
+        "n_books": 4,
         "two_sided": false,
-        "ev_per_dollar": -0.2883,
-        "edge_vs_fair": -0.0432
+        "ev_per_dollar": 0.8011,
+        "edge_vs_fair": 0.0516
       }
+    },
+    {
+      "player_id": "00-0038488",
+      "name": "Brady Russell",
+      "position": "RB",
+      "team": "SEA",
+      "opponent": "DAL",
+      "home": true,
+      "game_id": "2026_13_DAL_SEA",
+      "kickoff_utc": "2026-12-08T01:15:00+00:00",
+      "week": 13,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.11826,
+      "lambda_rush": 0.05335,
+      "lambda_rec": 0.06491,
+      "prob": 0.11153,
+      "expected_tds": 0.1183,
+      "team_expected_off_tds": 4.5,
+      "team_expected_rush_tds": 1.667,
+      "team_expected_rec_tds": 2.833,
+      "shares": {
+        "rush": 0.0256,
+        "rec": 0.0184
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 3.6,
+        "red_zone_targets": 0.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 4.5,
+          "implied_points": 43.62,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.3705,
+          "observed": 0.3633,
+          "n_tds": 53.4
+        },
+        "opp_rush": {
+          "value": 1.25,
+          "per_game": 1.369,
+          "n_games": 22.2
+        },
+        "opp_rec": {
+          "value": 1.2479,
+          "per_game": 2.027,
+          "n_games": 22.2
+        },
+        "game_line": {
+          "total": 64.8,
+          "spread": -22.5,
+          "implied_team_runs": 43.62
+        }
+      },
+      "break_even_american": 797,
+      "odds": {
+        "best_price_decimal": 66.0,
+        "best_price_american": 6500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0152,
+        "fair_prob": 0.0155,
+        "n_books": 4,
+        "two_sided": false,
+        "ev_per_dollar": 6.361,
+        "edge_vs_fair": 0.0961
+      }
+    },
+    {
+      "player_id": "00-0033077",
+      "name": "Dak Prescott",
+      "position": "QB",
+      "team": "DAL",
+      "opponent": "SEA",
+      "home": false,
+      "game_id": "2026_13_DAL_SEA",
+      "kickoff_utc": "2026-12-08T01:15:00+00:00",
+      "week": 13,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.08716,
+      "lambda_rush": 0.08716,
+      "lambda_rec": 0.0,
+      "prob": 0.08347,
+      "expected_tds": 0.0872,
+      "team_expected_off_tds": 2.192,
+      "team_expected_rush_tds": 0.834,
+      "team_expected_rec_tds": 1.358,
+      "shares": {
+        "rush": 0.1306,
+        "rec": 0.0
+      },
+      "usage": {
+        "carries": 55.2,
+        "goal_line_carries": 8.4,
+        "targets": 0.0,
+        "red_zone_targets": 0.0,
+        "prior_rush_tds": 4.2,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1922,
+          "implied_points": 21.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.3806,
+          "observed": 0.3787,
+          "n_tds": 73.4
+        },
+        "opp_rush": {
+          "value": 0.8,
+          "per_game": 0.632,
+          "n_games": 21.2
+        },
+        "opp_rec": {
+          "value": 0.8149,
+          "per_game": 1.085,
+          "n_games": 21.2
+        },
+        "game_line": {
+          "total": 64.8,
+          "spread": 22.5,
+          "implied_team_runs": 21.12
+        }
+      },
+      "break_even_american": 1098,
+      "odds": {
+        "best_price_decimal": 11.5,
+        "best_price_american": 1050,
+        "best_book": "BetRivers",
+        "implied_prob": 0.087,
+        "fair_prob": 0.0858,
+        "n_books": 5,
+        "two_sided": false,
+        "ev_per_dollar": -0.0401,
+        "edge_vs_fair": -0.0023
+      }
+    },
+    {
+      "player_id": "00-0037801",
+      "name": "KaVontae Turpin",
+      "position": "WR",
+      "team": "DAL",
+      "opponent": "SEA",
+      "home": false,
+      "game_id": "2026_13_DAL_SEA",
+      "kickoff_utc": "2026-12-08T01:15:00+00:00",
+      "week": 13,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.06905,
+      "lambda_rush": 0.01782,
+      "lambda_rec": 0.05123,
+      "prob": 0.06672,
+      "expected_tds": 0.0691,
+      "team_expected_off_tds": 2.192,
+      "team_expected_rush_tds": 0.834,
+      "team_expected_rec_tds": 1.358,
+      "shares": {
+        "rush": 0.0267,
+        "rec": 0.0463
+      },
+      "usage": {
+        "carries": 16.2,
+        "goal_line_carries": 0.0,
+        "targets": 36.8,
+        "red_zone_targets": 4.0,
+        "prior_rush_tds": 2.0,
+        "prior_rec_tds": 2.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1922,
+          "implied_points": 21.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.3806,
+          "observed": 0.3787,
+          "n_tds": 73.4
+        },
+        "opp_rush": {
+          "value": 0.8,
+          "per_game": 0.632,
+          "n_games": 21.2
+        },
+        "opp_rec": {
+          "value": 0.8149,
+          "per_game": 1.085,
+          "n_games": 21.2
+        },
+        "game_line": {
+          "total": 64.8,
+          "spread": 22.5,
+          "implied_team_runs": 21.12
+        }
+      },
+      "break_even_american": 1399,
+      "odds": null
     }
   ]
 }
