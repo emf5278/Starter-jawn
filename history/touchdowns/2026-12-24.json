@@ -1,0 +1,1504 @@
+{
+  "generated_at": "2026-12-24T13:35:20+00:00",
+  "date": "2026-12-24",
+  "season": 2026,
+  "week": 16,
+  "model_version": "td-0.1.0",
+  "n_games": 1,
+  "n_games_today": 1,
+  "window": "all",
+  "window_label": "all games",
+  "n_players_scored": 30,
+  "odds_available": true,
+  "game_lines_available": true,
+  "seasons_used": [
+    2026,
+    2025
+  ],
+  "current_season_games": 14,
+  "cold_start": false,
+  "league": {
+    "rush_td_per_team_game": 0.938,
+    "rec_td_per_team_game": 1.491
+  },
+  "top_n": 20,
+  "ev_min_prob": 0.1,
+  "ev_max_ratio": 1.3,
+  "games": [
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "season": 2026,
+      "week": 16,
+      "game_type": "REG",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "roof": "outdoors",
+      "stadium": "Lincoln Financial Field",
+      "home_score": null,
+      "away_score": null
+    }
+  ],
+  "players": [
+    {
+      "player_id": "00-0040583",
+      "name": "Woody Marks",
+      "position": "RB",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.40306,
+      "lambda_rush": 0.29296,
+      "lambda_rec": 0.1101,
+      "prob": 0.33173,
+      "expected_tds": 0.4031,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.4509,
+        "rec": 0.0747
+      },
+      "usage": {
+        "carries": 258.6,
+        "goal_line_carries": 10.399999999999999,
+        "targets": 63.599999999999994,
+        "red_zone_targets": 9.8,
+        "prior_rush_tds": 3.2,
+        "prior_rec_tds": 1.7999999999999998
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 201,
+      "odds": {
+        "best_price_decimal": 2.8,
+        "best_price_american": 180,
+        "best_book": "DraftKings",
+        "implied_prob": 0.3571,
+        "fair_prob": 0.34,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.0712,
+        "edge_vs_fair": -0.0083
+      }
+    },
+    {
+      "player_id": "00-0036554",
+      "name": "Nico Collins",
+      "position": "WR",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.33031,
+      "lambda_rush": 0.01822,
+      "lambda_rec": 0.31209,
+      "prob": 0.2813,
+      "expected_tds": 0.3303,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.028,
+        "rec": 0.2118
+      },
+      "usage": {
+        "carries": 3.2,
+        "goal_line_carries": 0.0,
+        "targets": 163.6,
+        "red_zone_targets": 22.4,
+        "prior_rush_tds": 0.6,
+        "prior_rec_tds": 9.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 255,
+      "odds": {
+        "best_price_decimal": 2.7,
+        "best_price_american": 170,
+        "best_book": "BetMGM",
+        "implied_prob": 0.3704,
+        "fair_prob": 0.3628,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.2405,
+        "edge_vs_fair": -0.0815
+      }
+    },
+    {
+      "player_id": "00-0034383",
+      "name": "Dalton Schultz",
+      "position": "TE",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.24223,
+      "lambda_rush": 0.01905,
+      "lambda_rec": 0.22317,
+      "prob": 0.21512,
+      "expected_tds": 0.2422,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0293,
+        "rec": 0.1515
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 136.2,
+        "red_zone_targets": 16.2,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 3.8
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 365,
+      "odds": {
+        "best_price_decimal": 5.5,
+        "best_price_american": 450,
+        "best_book": "BetMGM",
+        "implied_prob": 0.1818,
+        "fair_prob": 0.1806,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 0.1832,
+        "edge_vs_fair": 0.0346
+      }
+    },
+    {
+      "player_id": "00-0038618",
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.2348,
+      "lambda_rush": 0.0206,
+      "lambda_rec": 0.2142,
+      "prob": 0.20927,
+      "expected_tds": 0.2348,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0317,
+        "rec": 0.1454
+      },
+      "usage": {
+        "carries": 5.8,
+        "goal_line_carries": 1.0,
+        "targets": 117.19999999999999,
+        "red_zone_targets": 12.2,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 5.8
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 378,
+      "odds": {
+        "best_price_decimal": 5.25,
+        "best_price_american": 425,
+        "best_book": "BetMGM",
+        "implied_prob": 0.1905,
+        "fair_prob": 0.1965,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 0.0987,
+        "edge_vs_fair": 0.0127
+      }
+    },
+    {
+      "player_id": "00-0039849",
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.20739,
+      "lambda_rush": 0.01905,
+      "lambda_rec": 0.18833,
+      "prob": 0.18729,
+      "expected_tds": 0.2074,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0293,
+        "rec": 0.1278
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 91.4,
+        "red_zone_targets": 12.6,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 6.4
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 434,
+      "odds": {
+        "best_price_decimal": 5.0,
+        "best_price_american": 400,
+        "best_book": "BetRivers",
+        "implied_prob": 0.2,
+        "fair_prob": 0.2051,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.0635,
+        "edge_vs_fair": -0.0178
+      }
+    },
+    {
+      "player_id": "00-0036912",
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "team": "PHI",
+      "opponent": "HOU",
+      "home": true,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.19382,
+      "lambda_rush": 0.02591,
+      "lambda_rec": 0.16791,
+      "prob": 0.1762,
+      "expected_tds": 0.1938,
+      "team_expected_off_tds": 1.319,
+      "team_expected_rush_tds": 0.543,
+      "team_expected_rec_tds": 0.776,
+      "shares": {
+        "rush": 0.0476,
+        "rec": 0.2634
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 154.39999999999998,
+        "red_zone_targets": 12.2,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 8.4
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 1.3186,
+          "implied_points": 14.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4117,
+          "observed": 0.4234,
+          "n_tds": 54.8
+        },
+        "opp_rush": {
+          "value": 1.0031,
+          "per_game": 0.942,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.8219,
+          "per_game": 1.116,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 45.2,
+          "spread": 17.0,
+          "implied_team_runs": 14.12
+        }
+      },
+      "break_even_american": 468,
+      "odds": {
+        "best_price_decimal": 3.75,
+        "best_price_american": 275,
+        "best_book": "DraftKings",
+        "implied_prob": 0.2667,
+        "fair_prob": 0.255,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.3392,
+        "edge_vs_fair": -0.0788
+      }
+    },
+    {
+      "player_id": "00-0038608",
+      "name": "Kayshon Boutte",
+      "position": "WR",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.15874,
+      "lambda_rush": 0.01905,
+      "lambda_rec": 0.13968,
+      "prob": 0.14678,
+      "expected_tds": 0.1587,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0293,
+        "rec": 0.0948
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 58.599999999999994,
+        "red_zone_targets": 6.4,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 6.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 581,
+      "odds": {
+        "best_price_decimal": 13.5,
+        "best_price_american": 1250,
+        "best_book": "BetMGM",
+        "implied_prob": 0.0741,
+        "fair_prob": 0.077,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 0.9815,
+        "edge_vs_fair": 0.0697
+      }
+    },
+    {
+      "player_id": "00-0034351",
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "team": "PHI",
+      "opponent": "HOU",
+      "home": true,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.15188,
+      "lambda_rush": 0.02545,
+      "lambda_rec": 0.12644,
+      "prob": 0.14091,
+      "expected_tds": 0.1519,
+      "team_expected_off_tds": 1.319,
+      "team_expected_rush_tds": 0.543,
+      "team_expected_rec_tds": 0.776,
+      "shares": {
+        "rush": 0.0467,
+        "rec": 0.1983
+      },
+      "usage": {
+        "carries": 1.0,
+        "goal_line_carries": 0.0,
+        "targets": 93.19999999999999,
+        "red_zone_targets": 12.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 8.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 1.3186,
+          "implied_points": 14.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4117,
+          "observed": 0.4234,
+          "n_tds": 54.8
+        },
+        "opp_rush": {
+          "value": 1.0031,
+          "per_game": 0.942,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.8219,
+          "per_game": 1.116,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 45.2,
+          "spread": 17.0,
+          "implied_team_runs": 14.12
+        }
+      },
+      "break_even_american": 610,
+      "odds": {
+        "best_price_decimal": 6.5,
+        "best_price_american": 550,
+        "best_book": "DraftKings",
+        "implied_prob": 0.1538,
+        "fair_prob": 0.1541,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.0841,
+        "edge_vs_fair": -0.0132
+      }
+    },
+    {
+      "player_id": "00-0038555",
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "team": "PHI",
+      "opponent": "HOU",
+      "home": true,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.14167,
+      "lambda_rush": 0.12744,
+      "lambda_rec": 0.01423,
+      "prob": 0.13209,
+      "expected_tds": 0.1417,
+      "team_expected_off_tds": 1.319,
+      "team_expected_rush_tds": 0.543,
+      "team_expected_rec_tds": 0.776,
+      "shares": {
+        "rush": 0.234,
+        "rec": 0.0223
+      },
+      "usage": {
+        "carries": 71.8,
+        "goal_line_carries": 5.6,
+        "targets": 7.4,
+        "red_zone_targets": 0.6,
+        "prior_rush_tds": 2.2,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 1.3186,
+          "implied_points": 14.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4117,
+          "observed": 0.4234,
+          "n_tds": 54.8
+        },
+        "opp_rush": {
+          "value": 1.0031,
+          "per_game": 0.942,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.8219,
+          "per_game": 1.116,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 45.2,
+          "spread": 17.0,
+          "implied_team_runs": 14.12
+        }
+      },
+      "break_even_american": 657,
+      "odds": {
+        "best_price_decimal": 2.75,
+        "best_price_american": 175,
+        "best_book": "DraftKings",
+        "implied_prob": 0.3636,
+        "fair_prob": 0.3462,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.6368,
+        "edge_vs_fair": -0.2141
+      }
+    },
+    {
+      "player_id": "00-0040867",
+      "name": "Makai Lemon",
+      "position": "WR",
+      "team": "PHI",
+      "opponent": "HOU",
+      "home": true,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "low",
+      "rookie": true,
+      "changed_teams": false,
+      "lambda": 0.09786,
+      "lambda_rush": 0.02545,
+      "lambda_rec": 0.07241,
+      "prob": 0.09323,
+      "expected_tds": 0.0979,
+      "team_expected_off_tds": 1.319,
+      "team_expected_rush_tds": 0.543,
+      "team_expected_rec_tds": 0.776,
+      "shares": {
+        "rush": 0.0467,
+        "rec": 0.1136
+      },
+      "usage": {
+        "carries": 1.0,
+        "goal_line_carries": 0.0,
+        "targets": 78.0,
+        "red_zone_targets": 4.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 2.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 1.3186,
+          "implied_points": 14.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4117,
+          "observed": 0.4234,
+          "n_tds": 54.8
+        },
+        "opp_rush": {
+          "value": 1.0031,
+          "per_game": 0.942,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.8219,
+          "per_game": 1.116,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 45.2,
+          "spread": 17.0,
+          "implied_team_runs": 14.12
+        }
+      },
+      "break_even_american": 973,
+      "odds": {
+        "best_price_decimal": 7.5,
+        "best_price_american": 650,
+        "best_book": "DraftKings",
+        "implied_prob": 0.1333,
+        "fair_prob": 0.1324,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.3008,
+        "edge_vs_fair": -0.0392
+      }
+    },
+    {
+      "player_id": "00-0039746",
+      "name": "Will Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "opponent": "HOU",
+      "home": true,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.09659,
+      "lambda_rush": 0.07819,
+      "lambda_rec": 0.0184,
+      "prob": 0.09207,
+      "expected_tds": 0.0966,
+      "team_expected_off_tds": 1.319,
+      "team_expected_rush_tds": 0.543,
+      "team_expected_rec_tds": 0.776,
+      "shares": {
+        "rush": 0.1436,
+        "rec": 0.0289
+      },
+      "usage": {
+        "carries": 53.4,
+        "goal_line_carries": 2.0,
+        "targets": 19.2,
+        "red_zone_targets": 0.6,
+        "prior_rush_tds": 1.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 1.3186,
+          "implied_points": 14.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4117,
+          "observed": 0.4234,
+          "n_tds": 54.8
+        },
+        "opp_rush": {
+          "value": 1.0031,
+          "per_game": 0.942,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.8219,
+          "per_game": 1.116,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 45.2,
+          "spread": 17.0,
+          "implied_team_runs": 14.12
+        }
+      },
+      "break_even_american": 986,
+      "odds": {
+        "best_price_decimal": 3.7,
+        "best_price_american": 270,
+        "best_book": "BetOnline.ag",
+        "implied_prob": 0.2703,
+        "fair_prob": 0.255,
+        "n_books": 1,
+        "two_sided": false,
+        "ev_per_dollar": -0.6593,
+        "edge_vs_fair": -0.1629
+      }
+    },
+    {
+      "player_id": "00-0040024",
+      "name": "Darius Cooper",
+      "position": "WR",
+      "team": "PHI",
+      "opponent": "HOU",
+      "home": true,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.09604,
+      "lambda_rush": 0.02591,
+      "lambda_rec": 0.07013,
+      "prob": 0.09158,
+      "expected_tds": 0.096,
+      "team_expected_off_tds": 1.319,
+      "team_expected_rush_tds": 0.543,
+      "team_expected_rec_tds": 0.776,
+      "shares": {
+        "rush": 0.0476,
+        "rec": 0.11
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 53.6,
+        "red_zone_targets": 4.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 5.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 1.3186,
+          "implied_points": 14.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4117,
+          "observed": 0.4234,
+          "n_tds": 54.8
+        },
+        "opp_rush": {
+          "value": 1.0031,
+          "per_game": 0.942,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.8219,
+          "per_game": 1.116,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 45.2,
+          "spread": 17.0,
+          "implied_team_runs": 14.12
+        }
+      },
+      "break_even_american": 992,
+      "odds": {
+        "best_price_decimal": 6.5,
+        "best_price_american": 550,
+        "best_book": "BetOnline.ag",
+        "implied_prob": 0.1538,
+        "fair_prob": 0.1451,
+        "n_books": 1,
+        "two_sided": false,
+        "ev_per_dollar": -0.4047,
+        "edge_vs_fair": -0.0536
+      }
+    },
+    {
+      "player_id": "00-0030061",
+      "name": "Zach Ertz",
+      "position": "TE",
+      "team": "PHI",
+      "opponent": "HOU",
+      "home": true,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.09269,
+      "lambda_rush": 0.02591,
+      "lambda_rec": 0.06677,
+      "prob": 0.08852,
+      "expected_tds": 0.0927,
+      "team_expected_off_tds": 1.319,
+      "team_expected_rush_tds": 0.543,
+      "team_expected_rec_tds": 0.776,
+      "shares": {
+        "rush": 0.0476,
+        "rec": 0.1047
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 60.8,
+        "red_zone_targets": 9.399999999999999,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 2.4
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 1.3186,
+          "implied_points": 14.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4117,
+          "observed": 0.4234,
+          "n_tds": 54.8
+        },
+        "opp_rush": {
+          "value": 1.0031,
+          "per_game": 0.942,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.8219,
+          "per_game": 1.116,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 45.2,
+          "spread": 17.0,
+          "implied_team_runs": 14.12
+        }
+      },
+      "break_even_american": 1030,
+      "odds": {
+        "best_price_decimal": 26.0,
+        "best_price_american": 2500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0385,
+        "fair_prob": 0.0387,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 1.3015,
+        "edge_vs_fair": 0.0499
+      }
+    },
+    {
+      "player_id": "00-0038977",
+      "name": "Tank Dell",
+      "position": "WR",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.08106,
+      "lambda_rush": 0.01825,
+      "lambda_rec": 0.06282,
+      "prob": 0.07786,
+      "expected_tds": 0.0811,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0281,
+        "rec": 0.0426
+      },
+      "usage": {
+        "carries": 3.0,
+        "goal_line_carries": 0.0,
+        "targets": 39.0,
+        "red_zone_targets": 1.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 1.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 1184,
+      "odds": {
+        "best_price_decimal": 5.0,
+        "best_price_american": 400,
+        "best_book": "DraftKings",
+        "implied_prob": 0.2,
+        "fair_prob": 0.1945,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.6107,
+        "edge_vs_fair": -0.1167
+      }
+    },
+    {
+      "player_id": "00-0039163",
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.08098,
+      "lambda_rush": 0.08098,
+      "lambda_rec": 0.0,
+      "prob": 0.07778,
+      "expected_tds": 0.081,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.1246,
+        "rec": 0.0
+      },
+      "usage": {
+        "carries": 59.8,
+        "goal_line_carries": 2.2,
+        "targets": 0.0,
+        "red_zone_targets": 0.0,
+        "prior_rush_tds": 1.6,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 1186,
+      "odds": {
+        "best_price_decimal": 8.5,
+        "best_price_american": 750,
+        "best_book": "DraftKings",
+        "implied_prob": 0.1176,
+        "fair_prob": 0.1161,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.3389,
+        "edge_vs_fair": -0.0384
+      }
+    },
+    {
+      "player_id": "00-0038705",
+      "name": "Emari Demercado",
+      "position": "RB",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "medium",
+      "rookie": false,
+      "changed_teams": true,
+      "lambda": 0.08018,
+      "lambda_rush": 0.04191,
+      "lambda_rec": 0.03827,
+      "prob": 0.07705,
+      "expected_tds": 0.0802,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0645,
+        "rec": 0.026
+      },
+      "usage": {
+        "carries": 49.4,
+        "goal_line_carries": 0.0,
+        "targets": 18.0,
+        "red_zone_targets": 2.4,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 1198,
+      "odds": {
+        "best_price_decimal": 26.0,
+        "best_price_american": 2500,
+        "best_book": "BetRivers",
+        "implied_prob": 0.0385,
+        "fair_prob": 0.0472,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 1.0033,
+        "edge_vs_fair": 0.0299
+      }
+    },
+    {
+      "player_id": "00-0034981",
+      "name": "Foster Moreau",
+      "position": "TE",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.07683,
+      "lambda_rush": 0.01905,
+      "lambda_rec": 0.05778,
+      "prob": 0.07395,
+      "expected_tds": 0.0768,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0293,
+        "rec": 0.0392
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 21.0,
+        "red_zone_targets": 4.6,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 3.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 1252,
+      "odds": {
+        "best_price_decimal": 13.0,
+        "best_price_american": 1200,
+        "best_book": "FanDuel",
+        "implied_prob": 0.0769,
+        "fair_prob": 0.0786,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.0387,
+        "edge_vs_fair": -0.0047
+      }
+    },
+    {
+      "player_id": "00-0041472",
+      "name": "Marlin Klein",
+      "position": "TE",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "low",
+      "rookie": true,
+      "changed_teams": false,
+      "lambda": 0.05746,
+      "lambda_rush": 0.01905,
+      "lambda_rec": 0.03841,
+      "prob": 0.05584,
+      "expected_tds": 0.0575,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0293,
+        "rec": 0.0261
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 11.0,
+        "red_zone_targets": 2.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 2.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 1691,
+      "odds": {
+        "best_price_decimal": 10.0,
+        "best_price_american": 900,
+        "best_book": "BetOnline.ag",
+        "implied_prob": 0.1,
+        "fair_prob": 0.0943,
+        "n_books": 1,
+        "two_sided": false,
+        "ev_per_dollar": -0.4416,
+        "edge_vs_fair": -0.0385
+      }
+    },
+    {
+      "player_id": "00-0039359",
+      "name": "Cade Stover",
+      "position": "TE",
+      "team": "HOU",
+      "opponent": "PHI",
+      "home": false,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.05043,
+      "lambda_rush": 0.01803,
+      "lambda_rec": 0.0324,
+      "prob": 0.04918,
+      "expected_tds": 0.0504,
+      "team_expected_off_tds": 2.177,
+      "team_expected_rush_tds": 0.589,
+      "team_expected_rec_tds": 1.588,
+      "shares": {
+        "rush": 0.0278,
+        "rec": 0.022
+      },
+      "usage": {
+        "carries": 5.4,
+        "goal_line_carries": 0.0,
+        "targets": 13.6,
+        "red_zone_targets": 3.8,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.1772,
+          "implied_points": 21.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.2706,
+          "observed": 0.2159,
+          "n_tds": 52.8
+        },
+        "opp_rush": {
+          "value": 1.1029,
+          "per_game": 1.074,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.9278,
+          "per_game": 1.339,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 46.5,
+          "spread": 4.5,
+          "implied_team_runs": 21.0
+        }
+      },
+      "break_even_american": 1933,
+      "odds": {
+        "best_price_decimal": 18.5,
+        "best_price_american": 1750,
+        "best_book": "BetMGM",
+        "implied_prob": 0.0541,
+        "fair_prob": 0.0629,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.0902,
+        "edge_vs_fair": -0.0137
+      }
+    },
+    {
+      "player_id": "00-0036265",
+      "name": "AJ Dillon",
+      "position": "RB",
+      "team": "PHI",
+      "opponent": "HOU",
+      "home": true,
+      "game_id": "2026_16_HOU_PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "week": 16,
+      "confidence": "medium",
+      "rookie": false,
+      "changed_teams": true,
+      "lambda": 0.04776,
+      "lambda_rush": 0.03372,
+      "lambda_rec": 0.01404,
+      "prob": 0.04664,
+      "expected_tds": 0.0478,
+      "team_expected_off_tds": 1.319,
+      "team_expected_rush_tds": 0.543,
+      "team_expected_rec_tds": 0.776,
+      "shares": {
+        "rush": 0.0619,
+        "rec": 0.022
+      },
+      "usage": {
+        "carries": 24.2,
+        "goal_line_carries": 0.0,
+        "targets": 5.8,
+        "red_zone_targets": 0.6,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 1.3186,
+          "implied_points": 14.12,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4117,
+          "observed": 0.4234,
+          "n_tds": 54.8
+        },
+        "opp_rush": {
+          "value": 1.0031,
+          "per_game": 0.942,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 0.8219,
+          "per_game": 1.116,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 45.2,
+          "spread": 17.0,
+          "implied_team_runs": 14.12
+        }
+      },
+      "break_even_american": 2044,
+      "odds": {
+        "best_price_decimal": 11.5,
+        "best_price_american": 1050,
+        "best_book": "BetMGM",
+        "implied_prob": 0.087,
+        "fair_prob": 0.0858,
+        "n_books": 5,
+        "two_sided": false,
+        "ev_per_dollar": -0.4636,
+        "edge_vs_fair": -0.0391
+      }
+    }
+  ]
+}
