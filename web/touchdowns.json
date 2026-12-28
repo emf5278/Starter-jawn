@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T13:35:18+00:00",
+  "generated_at": "2026-12-28T23:18:26+00:00",
   "date": "2026-12-28",
   "season": 2026,
   "week": 16,
   "model_version": "td-0.1.0",
   "n_games": 1,
   "n_games_today": 1,
-  "window": "all",
-  "window_label": "all games",
+  "window": "late",
+  "window_label": "late games (4pm ET and later)",
   "n_players_scored": 28,
   "odds_available": true,
   "game_lines_available": true,
@@ -53,14 +53,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.86966,
-      "lambda_rush": 0.62882,
-      "lambda_rec": 0.24084,
-      "prob": 0.58091,
-      "expected_tds": 0.8697,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 1.066,
-      "team_expected_rec_tds": 1.454,
+      "lambda": 0.85372,
+      "lambda_rush": 0.6173,
+      "lambda_rec": 0.23642,
+      "prob": 0.57417,
+      "expected_tds": 0.8537,
+      "team_expected_off_tds": 2.474,
+      "team_expected_rush_tds": 1.047,
+      "team_expected_rec_tds": 1.428,
       "shares": {
         "rush": 0.5737,
         "rec": 0.1484
@@ -75,8 +75,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 2.4742,
+          "implied_points": 23.38,
           "source": "game line"
         },
         "team_rush_split": {
@@ -95,22 +95,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 4.0,
-          "implied_team_runs": 23.75
+          "total": 51.2,
+          "spread": 4.5,
+          "implied_team_runs": 23.38
         }
       },
-      "break_even_american": -139,
+      "break_even_american": -135,
       "odds": {
-        "best_price_decimal": 1.31,
-        "best_price_american": -323,
-        "best_book": "BetMGM",
-        "implied_prob": 0.7634,
-        "fair_prob": 0.7342,
+        "best_price_decimal": 1.3,
+        "best_price_american": -333,
+        "best_book": "FanDuel",
+        "implied_prob": 0.7692,
+        "fair_prob": 0.7428,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.239,
-        "edge_vs_fair": -0.1533
+        "ev_per_dollar": -0.2536,
+        "edge_vs_fair": -0.1687
       }
     },
     {
@@ -126,14 +126,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.50905,
-      "lambda_rush": 0.02579,
-      "lambda_rec": 0.48326,
-      "prob": 0.39893,
-      "expected_tds": 0.509,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 1.066,
-      "team_expected_rec_tds": 1.454,
+      "lambda": 0.49971,
+      "lambda_rush": 0.02531,
+      "lambda_rec": 0.4744,
+      "prob": 0.3933,
+      "expected_tds": 0.4997,
+      "team_expected_off_tds": 2.474,
+      "team_expected_rush_tds": 1.047,
+      "team_expected_rec_tds": 1.428,
       "shares": {
         "rush": 0.0235,
         "rec": 0.2977
@@ -148,8 +148,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 2.4742,
+          "implied_points": 23.38,
           "source": "game line"
         },
         "team_rush_split": {
@@ -168,22 +168,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 4.0,
-          "implied_team_runs": 23.75
+          "total": 51.2,
+          "spread": 4.5,
+          "implied_team_runs": 23.38
         }
       },
-      "break_even_american": 151,
+      "break_even_american": 154,
       "odds": {
-        "best_price_decimal": 1.96,
-        "best_price_american": -104,
+        "best_price_decimal": 2.07,
+        "best_price_american": 107,
         "best_book": "BetRivers",
-        "implied_prob": 0.5102,
-        "fair_prob": 0.5031,
+        "implied_prob": 0.4831,
+        "fair_prob": 0.4889,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.2181,
-        "edge_vs_fair": -0.1042
+        "ev_per_dollar": -0.1859,
+        "edge_vs_fair": -0.0956
       }
     },
     {
@@ -199,14 +199,14 @@
       "confidence": "medium",
       "rookie": false,
       "changed_teams": true,
-      "lambda": 0.45384,
-      "lambda_rush": 0.02514,
-      "lambda_rec": 0.4287,
-      "prob": 0.36482,
-      "expected_tds": 0.4538,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.45914,
+      "lambda_rush": 0.02543,
+      "lambda_rec": 0.4337,
+      "prob": 0.36817,
+      "expected_tds": 0.4591,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.0229,
         "rec": 0.2332
@@ -221,8 +221,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -241,22 +241,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 174,
+      "break_even_american": 172,
       "odds": {
         "best_price_decimal": 2.6,
         "best_price_american": 160,
         "best_book": "DraftKings",
         "implied_prob": 0.3846,
-        "fair_prob": 0.3774,
+        "fair_prob": 0.3775,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.0515,
-        "edge_vs_fair": -0.0125
+        "ev_per_dollar": -0.0428,
+        "edge_vs_fair": -0.0093
       }
     },
     {
@@ -272,14 +272,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.4295,
-      "lambda_rush": 0.31564,
-      "lambda_rec": 0.11387,
-      "prob": 0.34917,
-      "expected_tds": 0.4295,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.43451,
+      "lambda_rush": 0.31932,
+      "lambda_rec": 0.11519,
+      "prob": 0.35242,
+      "expected_tds": 0.4345,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.287,
         "rec": 0.0619
@@ -294,8 +294,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -314,22 +314,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 186,
+      "break_even_american": 184,
       "odds": {
-        "best_price_decimal": 2.35,
-        "best_price_american": 135,
+        "best_price_decimal": 2.4,
+        "best_price_american": 140,
         "best_book": "DraftKings",
-        "implied_prob": 0.4255,
-        "fair_prob": 0.4058,
+        "implied_prob": 0.4167,
+        "fair_prob": 0.4016,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.1795,
-        "edge_vs_fair": -0.0566
+        "ev_per_dollar": -0.1542,
+        "edge_vs_fair": -0.0492
       }
     },
     {
@@ -345,14 +345,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.40282,
-      "lambda_rush": 0.02514,
-      "lambda_rec": 0.37768,
-      "prob": 0.33157,
-      "expected_tds": 0.4028,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.40751,
+      "lambda_rush": 0.02543,
+      "lambda_rec": 0.38208,
+      "prob": 0.3347,
+      "expected_tds": 0.4075,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.0229,
         "rec": 0.2055
@@ -367,8 +367,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -387,22 +387,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 202,
+      "break_even_american": 199,
       "odds": {
-        "best_price_decimal": 2.7,
-        "best_price_american": 170,
-        "best_book": "BetMGM",
-        "implied_prob": 0.3704,
-        "fair_prob": 0.3628,
+        "best_price_decimal": 2.75,
+        "best_price_american": 175,
+        "best_book": "DraftKings",
+        "implied_prob": 0.3636,
+        "fair_prob": 0.3812,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.1048,
-        "edge_vs_fair": -0.0313
+        "ev_per_dollar": -0.0796,
+        "edge_vs_fair": -0.0465
       }
     },
     {
@@ -418,14 +418,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.34502,
-      "lambda_rush": 0.02827,
-      "lambda_rec": 0.31675,
-      "prob": 0.2918,
-      "expected_tds": 0.345,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 1.066,
-      "team_expected_rec_tds": 1.454,
+      "lambda": 0.3387,
+      "lambda_rush": 0.02776,
+      "lambda_rec": 0.31094,
+      "prob": 0.2873,
+      "expected_tds": 0.3387,
+      "team_expected_off_tds": 2.474,
+      "team_expected_rush_tds": 1.047,
+      "team_expected_rec_tds": 1.428,
       "shares": {
         "rush": 0.0258,
         "rec": 0.1951
@@ -440,8 +440,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 2.4742,
+          "implied_points": 23.38,
           "source": "game line"
         },
         "team_rush_split": {
@@ -460,22 +460,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 4.0,
-          "implied_team_runs": 23.75
+          "total": 51.2,
+          "spread": 4.5,
+          "implied_team_runs": 23.38
         }
       },
-      "break_even_american": 243,
+      "break_even_american": 248,
       "odds": {
-        "best_price_decimal": 2.45,
-        "best_price_american": 145,
-        "best_book": "BetMGM",
-        "implied_prob": 0.4082,
-        "fair_prob": 0.3931,
+        "best_price_decimal": 2.35,
+        "best_price_american": 135,
+        "best_book": "DraftKings",
+        "implied_prob": 0.4255,
+        "fair_prob": 0.4195,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.2851,
-        "edge_vs_fair": -0.1013
+        "ev_per_dollar": -0.3248,
+        "edge_vs_fair": -0.1322
       }
     },
     {
@@ -491,14 +491,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.29383,
-      "lambda_rush": 0.20381,
-      "lambda_rec": 0.09002,
-      "prob": 0.2546,
-      "expected_tds": 0.2938,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.29726,
+      "lambda_rush": 0.20619,
+      "lambda_rec": 0.09107,
+      "prob": 0.25715,
+      "expected_tds": 0.2973,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.1853,
         "rec": 0.049
@@ -513,8 +513,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -533,22 +533,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 293,
+      "break_even_american": 289,
       "odds": {
-        "best_price_decimal": 23.0,
-        "best_price_american": 2200,
-        "best_book": "FanDuel",
-        "implied_prob": 0.0435,
-        "fair_prob": 0.048,
+        "best_price_decimal": 26.0,
+        "best_price_american": 2500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0385,
+        "fair_prob": 0.0417,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": 4.8558,
-        "edge_vs_fair": 0.2066
+        "ev_per_dollar": 5.6859,
+        "edge_vs_fair": 0.2154
       }
     },
     {
@@ -564,14 +564,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.27511,
-      "lambda_rush": 0.16398,
-      "lambda_rec": 0.11112,
-      "prob": 0.24051,
-      "expected_tds": 0.2751,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.27831,
+      "lambda_rush": 0.16589,
+      "lambda_rec": 0.11242,
+      "prob": 0.24294,
+      "expected_tds": 0.2783,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.1491,
         "rec": 0.0604
@@ -586,8 +586,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -606,22 +606,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 316,
+      "break_even_american": 312,
       "odds": {
         "best_price_decimal": 4.8,
         "best_price_american": 380,
-        "best_book": "DraftKings",
+        "best_book": "BetMGM",
         "implied_prob": 0.2083,
-        "fair_prob": 0.1965,
+        "fair_prob": 0.2076,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": 0.1544,
-        "edge_vs_fair": 0.044
+        "ev_per_dollar": 0.1661,
+        "edge_vs_fair": 0.0354
       }
     },
     {
@@ -637,14 +637,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.25298,
-      "lambda_rush": 0.02664,
-      "lambda_rec": 0.22634,
-      "prob": 0.22352,
-      "expected_tds": 0.253,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 1.066,
-      "team_expected_rec_tds": 1.454,
+      "lambda": 0.24835,
+      "lambda_rush": 0.02616,
+      "lambda_rec": 0.22219,
+      "prob": 0.21991,
+      "expected_tds": 0.2483,
+      "team_expected_off_tds": 2.474,
+      "team_expected_rush_tds": 1.047,
+      "team_expected_rec_tds": 1.428,
       "shares": {
         "rush": 0.0243,
         "rec": 0.1394
@@ -659,8 +659,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 2.4742,
+          "implied_points": 23.38,
           "source": "game line"
         },
         "team_rush_split": {
@@ -679,22 +679,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 4.0,
-          "implied_team_runs": 23.75
+          "total": 51.2,
+          "spread": 4.5,
+          "implied_team_runs": 23.38
         }
       },
-      "break_even_american": 347,
+      "break_even_american": 355,
       "odds": {
         "best_price_decimal": 2.4,
         "best_price_american": 140,
-        "best_book": "BetMGM",
+        "best_book": "DraftKings",
         "implied_prob": 0.4167,
-        "fair_prob": 0.4014,
+        "fair_prob": 0.4102,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.4636,
-        "edge_vs_fair": -0.1779
+        "ev_per_dollar": -0.4722,
+        "edge_vs_fair": -0.1903
       }
     },
     {
@@ -710,14 +710,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.20823,
-      "lambda_rush": 0.02514,
-      "lambda_rec": 0.18309,
-      "prob": 0.18798,
-      "expected_tds": 0.2082,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.21066,
+      "lambda_rush": 0.02543,
+      "lambda_rec": 0.18523,
+      "prob": 0.18995,
+      "expected_tds": 0.2107,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.0229,
         "rec": 0.0996
@@ -732,8 +732,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -752,22 +752,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 432,
+      "break_even_american": 426,
       "odds": {
-        "best_price_decimal": 18.5,
-        "best_price_american": 1750,
-        "best_book": "BetMGM",
-        "implied_prob": 0.0541,
-        "fair_prob": 0.0555,
+        "best_price_decimal": 20.0,
+        "best_price_american": 1900,
+        "best_book": "FanDuel",
+        "implied_prob": 0.05,
+        "fair_prob": 0.051,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": 2.4776,
-        "edge_vs_fair": 0.1325
+        "ev_per_dollar": 2.799,
+        "edge_vs_fair": 0.1389
       }
     },
     {
@@ -783,14 +783,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.20333,
-      "lambda_rush": 0.02372,
-      "lambda_rec": 0.17961,
-      "prob": 0.18399,
-      "expected_tds": 0.2033,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.2057,
+      "lambda_rush": 0.02399,
+      "lambda_rec": 0.18171,
+      "prob": 0.18592,
+      "expected_tds": 0.2057,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.0216,
         "rec": 0.0977
@@ -805,8 +805,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -825,12 +825,12 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 444,
+      "break_even_american": 438,
       "odds": null
     },
     {
@@ -846,14 +846,14 @@
       "confidence": "low",
       "rookie": true,
       "changed_teams": false,
-      "lambda": 0.18845,
-      "lambda_rush": 0.02514,
-      "lambda_rec": 0.16331,
-      "prob": 0.17176,
-      "expected_tds": 0.1885,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.19065,
+      "lambda_rush": 0.02543,
+      "lambda_rec": 0.16521,
+      "prob": 0.17358,
+      "expected_tds": 0.1906,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.0229,
         "rec": 0.0888
@@ -868,8 +868,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -888,22 +888,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 482,
+      "break_even_american": 476,
       "odds": {
-        "best_price_decimal": 5.5,
-        "best_price_american": 450,
+        "best_price_decimal": 5.0,
+        "best_price_american": 400,
         "best_book": "DraftKings",
-        "implied_prob": 0.1818,
-        "fair_prob": 0.1926,
+        "implied_prob": 0.2,
+        "fair_prob": 0.1965,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.0553,
-        "edge_vs_fair": -0.0209
+        "ev_per_dollar": -0.1321,
+        "edge_vs_fair": -0.023
       }
     },
     {
@@ -919,14 +919,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.16358,
-      "lambda_rush": 0.02713,
-      "lambda_rec": 0.13644,
-      "prob": 0.1509,
-      "expected_tds": 0.1636,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 1.066,
-      "team_expected_rec_tds": 1.454,
+      "lambda": 0.16058,
+      "lambda_rush": 0.02664,
+      "lambda_rec": 0.13394,
+      "prob": 0.14835,
+      "expected_tds": 0.1606,
+      "team_expected_off_tds": 2.474,
+      "team_expected_rush_tds": 1.047,
+      "team_expected_rec_tds": 1.428,
       "shares": {
         "rush": 0.0248,
         "rec": 0.0841
@@ -941,8 +941,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 2.4742,
+          "implied_points": 23.38,
           "source": "game line"
         },
         "team_rush_split": {
@@ -961,22 +961,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 4.0,
-          "implied_team_runs": 23.75
+          "total": 51.2,
+          "spread": 4.5,
+          "implied_team_runs": 23.38
         }
       },
-      "break_even_american": 563,
+      "break_even_american": 574,
       "odds": {
-        "best_price_decimal": 4.5,
-        "best_price_american": 350,
+        "best_price_decimal": 4.7,
+        "best_price_american": 370,
         "best_book": "DraftKings",
-        "implied_prob": 0.2222,
-        "fair_prob": 0.2144,
-        "n_books": 5,
+        "implied_prob": 0.2128,
+        "fair_prob": 0.2274,
+        "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.3209,
-        "edge_vs_fair": -0.0635
+        "ev_per_dollar": -0.3028,
+        "edge_vs_fair": -0.079
       }
     },
     {
@@ -992,14 +992,14 @@
       "confidence": "medium",
       "rookie": false,
       "changed_teams": true,
-      "lambda": 0.13367,
-      "lambda_rush": 0.09449,
-      "lambda_rec": 0.03918,
-      "prob": 0.12512,
-      "expected_tds": 0.1337,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 1.066,
-      "team_expected_rec_tds": 1.454,
+      "lambda": 0.13122,
+      "lambda_rush": 0.09275,
+      "lambda_rec": 0.03846,
+      "prob": 0.12297,
+      "expected_tds": 0.1312,
+      "team_expected_off_tds": 2.474,
+      "team_expected_rush_tds": 1.047,
+      "team_expected_rec_tds": 1.428,
       "shares": {
         "rush": 0.0862,
         "rec": 0.0241
@@ -1014,8 +1014,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 2.4742,
+          "implied_points": 23.38,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1034,22 +1034,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 4.0,
-          "implied_team_runs": 23.75
+          "total": 51.2,
+          "spread": 4.5,
+          "implied_team_runs": 23.38
         }
       },
-      "break_even_american": 699,
+      "break_even_american": 713,
       "odds": {
-        "best_price_decimal": 8.5,
-        "best_price_american": 750,
-        "best_book": "DraftKings",
-        "implied_prob": 0.1176,
-        "fair_prob": 0.1179,
-        "n_books": 5,
+        "best_price_decimal": 9.25,
+        "best_price_american": 825,
+        "best_book": "BetMGM",
+        "implied_prob": 0.1081,
+        "fair_prob": 0.1127,
+        "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": 0.0635,
-        "edge_vs_fair": 0.0072
+        "ev_per_dollar": 0.1375,
+        "edge_vs_fair": 0.0103
       }
     },
     {
@@ -1065,14 +1065,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.11288,
-      "lambda_rush": 0.11288,
+      "lambda": 0.11419,
+      "lambda_rush": 0.11419,
       "lambda_rec": 0.0,
-      "prob": 0.10674,
-      "expected_tds": 0.1129,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "prob": 0.10791,
+      "expected_tds": 0.1142,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.1026,
         "rec": 0.0
@@ -1087,8 +1087,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1107,22 +1107,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 837,
+      "break_even_american": 827,
       "odds": {
-        "best_price_decimal": 3.8,
-        "best_price_american": 280,
+        "best_price_decimal": 3.9,
+        "best_price_american": 290,
         "best_book": "DraftKings",
-        "implied_prob": 0.2632,
-        "fair_prob": 0.2621,
+        "implied_prob": 0.2564,
+        "fair_prob": 0.2419,
         "n_books": 5,
         "two_sided": false,
-        "ev_per_dollar": -0.5944,
-        "edge_vs_fair": -0.1553
+        "ev_per_dollar": -0.5792,
+        "edge_vs_fair": -0.134
       }
     },
     {
@@ -1138,14 +1138,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.10995,
-      "lambda_rush": 0.0749,
-      "lambda_rec": 0.03505,
-      "prob": 0.10412,
-      "expected_tds": 0.11,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 1.066,
-      "team_expected_rec_tds": 1.454,
+      "lambda": 0.10794,
+      "lambda_rush": 0.07353,
+      "lambda_rec": 0.03441,
+      "prob": 0.10232,
+      "expected_tds": 0.1079,
+      "team_expected_off_tds": 2.474,
+      "team_expected_rush_tds": 1.047,
+      "team_expected_rec_tds": 1.428,
       "shares": {
         "rush": 0.0683,
         "rec": 0.0216
@@ -1160,8 +1160,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 2.4742,
+          "implied_points": 23.38,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1180,12 +1180,12 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 4.0,
-          "implied_team_runs": 23.75
+          "total": 51.2,
+          "spread": 4.5,
+          "implied_team_runs": 23.38
         }
       },
-      "break_even_american": 860,
+      "break_even_american": 877,
       "odds": {
         "best_price_decimal": 8.5,
         "best_price_american": 750,
@@ -1194,8 +1194,8 @@
         "fair_prob": 0.1179,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.115,
-        "edge_vs_fair": -0.0138
+        "ev_per_dollar": -0.1303,
+        "edge_vs_fair": -0.0156
       }
     },
     {
@@ -1211,14 +1211,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.08032,
-      "lambda_rush": 0.02713,
-      "lambda_rec": 0.05319,
-      "prob": 0.07718,
-      "expected_tds": 0.0803,
-      "team_expected_off_tds": 2.52,
-      "team_expected_rush_tds": 1.066,
-      "team_expected_rec_tds": 1.454,
+      "lambda": 0.07885,
+      "lambda_rush": 0.02664,
+      "lambda_rec": 0.05221,
+      "prob": 0.07582,
+      "expected_tds": 0.0789,
+      "team_expected_off_tds": 2.474,
+      "team_expected_rush_tds": 1.047,
+      "team_expected_rec_tds": 1.428,
       "shares": {
         "rush": 0.0248,
         "rec": 0.0328
@@ -1233,8 +1233,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5204,
-          "implied_points": 23.75,
+          "value": 2.4742,
+          "implied_points": 23.38,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1253,22 +1253,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 4.0,
-          "implied_team_runs": 23.75
+          "total": 51.2,
+          "spread": 4.5,
+          "implied_team_runs": 23.38
         }
       },
-      "break_even_american": 1196,
+      "break_even_american": 1219,
       "odds": {
-        "best_price_decimal": 9.5,
-        "best_price_american": 850,
+        "best_price_decimal": 12.0,
+        "best_price_american": 1100,
         "best_book": "DraftKings",
-        "implied_prob": 0.1053,
-        "fair_prob": 0.1048,
+        "implied_prob": 0.0833,
+        "fair_prob": 0.0943,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.2668,
-        "edge_vs_fair": -0.0276
+        "ev_per_dollar": -0.0902,
+        "edge_vs_fair": -0.0185
       }
     },
     {
@@ -1284,14 +1284,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.06569,
-      "lambda_rush": 0.02514,
-      "lambda_rec": 0.04055,
-      "prob": 0.06358,
-      "expected_tds": 0.0657,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.06646,
+      "lambda_rush": 0.02543,
+      "lambda_rec": 0.04102,
+      "prob": 0.0643,
+      "expected_tds": 0.0665,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.0229,
         "rec": 0.0221
@@ -1306,8 +1306,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1326,22 +1326,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 1473,
+      "break_even_american": 1455,
       "odds": {
-        "best_price_decimal": 10.0,
-        "best_price_american": 900,
-        "best_book": "DraftKings",
-        "implied_prob": 0.1,
-        "fair_prob": 0.1011,
+        "best_price_decimal": 13.0,
+        "best_price_american": 1200,
+        "best_book": "FanDuel",
+        "implied_prob": 0.0769,
+        "fair_prob": 0.0858,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.3642,
-        "edge_vs_fair": -0.0375
+        "ev_per_dollar": -0.1641,
+        "edge_vs_fair": -0.0215
       }
     },
     {
@@ -1357,14 +1357,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.06282,
-      "lambda_rush": 0.02514,
-      "lambda_rec": 0.03768,
-      "prob": 0.06089,
-      "expected_tds": 0.0628,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.06355,
+      "lambda_rush": 0.02543,
+      "lambda_rec": 0.03812,
+      "prob": 0.06157,
+      "expected_tds": 0.0635,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.0229,
         "rec": 0.0205
@@ -1379,8 +1379,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1399,22 +1399,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 1542,
+      "break_even_american": 1524,
       "odds": {
-        "best_price_decimal": 36.0,
-        "best_price_american": 3500,
-        "best_book": "DraftKings",
-        "implied_prob": 0.0278,
-        "fair_prob": 0.027,
+        "best_price_decimal": 41.0,
+        "best_price_american": 4000,
+        "best_book": "FanDuel",
+        "implied_prob": 0.0244,
+        "fair_prob": 0.0288,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": 1.192,
-        "edge_vs_fair": 0.0339
+        "ev_per_dollar": 1.5244,
+        "edge_vs_fair": 0.0327
       }
     },
     {
@@ -1430,14 +1430,14 @@
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.06254,
-      "lambda_rush": 0.02446,
-      "lambda_rec": 0.03808,
-      "prob": 0.06063,
-      "expected_tds": 0.0625,
-      "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 1.177,
-      "team_expected_rec_tds": 1.5,
+      "lambda": 0.06327,
+      "lambda_rush": 0.02474,
+      "lambda_rec": 0.03853,
+      "prob": 0.06131,
+      "expected_tds": 0.0633,
+      "team_expected_off_tds": 2.708,
+      "team_expected_rush_tds": 1.19,
+      "team_expected_rec_tds": 1.517,
       "shares": {
         "rush": 0.0222,
         "rec": 0.0207
@@ -1452,8 +1452,8 @@
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.6763,
-          "implied_points": 25.0,
+          "value": 2.7075,
+          "implied_points": 25.25,
           "source": "game line"
         },
         "team_rush_split": {
@@ -1472,22 +1472,22 @@
           "n_games": 24.2
         },
         "game_line": {
-          "total": 52.5,
-          "spread": 2.5,
-          "implied_team_runs": 25.0
+          "total": 53.5,
+          "spread": 3.0,
+          "implied_team_runs": 25.25
         }
       },
-      "break_even_american": 1549,
+      "break_even_american": 1531,
       "odds": {
-        "best_price_decimal": 29.0,
-        "best_price_american": 2800,
-        "best_book": "BetMGM",
-        "implied_prob": 0.0345,
-        "fair_prob": 0.0387,
+        "best_price_decimal": 36.0,
+        "best_price_american": 3500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0278,
+        "fair_prob": 0.0331,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": 0.7583,
-        "edge_vs_fair": 0.022
+        "ev_per_dollar": 1.2072,
+        "edge_vs_fair": 0.0282
       }
     }
   ]
