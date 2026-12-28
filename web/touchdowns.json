@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T18:26:19+00:00",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28T13:35:18+00:00",
+  "date": "2026-12-28",
   "season": 2026,
   "week": 16,
   "model_version": "td-0.1.0",
-  "n_games": 3,
-  "n_games_today": 9,
-  "window": "late",
-  "window_label": "late games (4pm ET and later)",
-  "n_players_scored": 90,
+  "n_games": 1,
+  "n_games_today": 1,
+  "window": "all",
+  "window_label": "all games",
+  "n_players_scored": 28,
   "odds_available": true,
   "game_lines_available": true,
   "seasons_used": [
@@ -26,297 +26,198 @@
   "ev_max_ratio": 1.3,
   "games": [
     {
-      "game_id": "2026_16_TEN_LV",
+      "game_id": "2026_16_NYG_DET",
       "season": 2026,
       "week": 16,
       "game_type": "REG",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
-      "home_team": "LV",
-      "away_team": "TEN",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "home_team": "DET",
+      "away_team": "NYG",
       "roof": "dome",
-      "stadium": "Allegiant Stadium",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "game_id": "2026_16_SF_KC",
-      "season": 2026,
-      "week": 16,
-      "game_type": "REG",
-      "kickoff_utc": "2026-12-27T21:25:00+00:00",
-      "home_team": "KC",
-      "away_team": "SF",
-      "roof": "outdoors",
-      "stadium": "GEHA Field at Arrowhead Stadium",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "game_id": "2026_16_JAX_DAL",
-      "season": 2026,
-      "week": 16,
-      "game_type": "REG",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "home_team": "DAL",
-      "away_team": "JAX",
-      "roof": null,
-      "stadium": "AT&T Stadium",
+      "stadium": "Ford Field",
       "home_score": null,
       "away_score": null
     }
   ],
   "players": [
     {
-      "player_id": "00-0040122",
-      "name": "Ashton Jeanty",
+      "player_id": "00-0039139",
+      "name": "Jahmyr Gibbs",
       "position": "RB",
-      "team": "LV",
-      "opponent": "TEN",
+      "team": "DET",
+      "opponent": "NYG",
       "home": true,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.84291,
-      "lambda_rush": 0.44446,
-      "lambda_rec": 0.39845,
-      "prob": 0.56954,
-      "expected_tds": 0.8429,
-      "team_expected_off_tds": 2.957,
-      "team_expected_rush_tds": 0.785,
-      "team_expected_rec_tds": 2.172,
+      "lambda": 0.86966,
+      "lambda_rush": 0.62882,
+      "lambda_rec": 0.24084,
+      "prob": 0.58091,
+      "expected_tds": 0.8697,
+      "team_expected_off_tds": 2.52,
+      "team_expected_rush_tds": 1.066,
+      "team_expected_rec_tds": 1.454,
       "shares": {
-        "rush": 0.4529,
-        "rec": 0.1768
+        "rush": 0.5737,
+        "rec": 0.1484
       },
       "usage": {
-        "carries": 339.2,
-        "goal_line_carries": 18.6,
-        "targets": 128.8,
-        "red_zone_targets": 20.0,
-        "prior_rush_tds": 4.0,
-        "prior_rec_tds": 8.0
+        "carries": 432.79999999999995,
+        "goal_line_carries": 30.0,
+        "targets": 128.4,
+        "red_zone_targets": 19.0,
+        "prior_rush_tds": 26.8,
+        "prior_rec_tds": 5.0
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.9571,
-          "implied_points": 27.25,
+          "value": 2.5204,
+          "implied_points": 23.75,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.2655,
-          "observed": 0.2041,
-          "n_tds": 49.0
+          "value": 0.423,
+          "observed": 0.4347,
+          "n_tds": 79.6
         },
         "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.512,
+          "value": 1.0281,
+          "per_game": 0.975,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 1.0376,
-          "per_game": 1.57,
+          "value": 1.1161,
+          "per_game": 1.736,
           "n_games": 24.2
         },
         "game_line": {
           "total": 51.5,
-          "spread": -3.0,
-          "implied_team_runs": 27.25
+          "spread": 4.0,
+          "implied_team_runs": 23.75
         }
       },
-      "break_even_american": -132,
+      "break_even_american": -139,
       "odds": {
-        "best_price_decimal": 1.57,
-        "best_price_american": -175,
-        "best_book": "FanDuel",
-        "implied_prob": 0.6369,
-        "fair_prob": 0.6186,
+        "best_price_decimal": 1.31,
+        "best_price_american": -323,
+        "best_book": "BetMGM",
+        "implied_prob": 0.7634,
+        "fair_prob": 0.7342,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.1058,
-        "edge_vs_fair": -0.0491
+        "ev_per_dollar": -0.239,
+        "edge_vs_fair": -0.1533
       }
     },
     {
-      "player_id": "00-0035261",
-      "name": "Tony Pollard",
-      "position": "RB",
-      "team": "TEN",
-      "opponent": "LV",
-      "home": false,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "player_id": "00-0036963",
+      "name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "team": "DET",
+      "opponent": "NYG",
+      "home": true,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.82186,
-      "lambda_rush": 0.62878,
-      "lambda_rec": 0.19308,
-      "prob": 0.56039,
-      "expected_tds": 0.8219,
-      "team_expected_off_tds": 2.583,
-      "team_expected_rush_tds": 1.021,
-      "team_expected_rec_tds": 1.561,
+      "lambda": 0.50905,
+      "lambda_rush": 0.02579,
+      "lambda_rec": 0.48326,
+      "prob": 0.39893,
+      "expected_tds": 0.509,
+      "team_expected_off_tds": 2.52,
+      "team_expected_rush_tds": 1.066,
+      "team_expected_rec_tds": 1.454,
       "shares": {
-        "rush": 0.4924,
-        "rec": 0.1074
+        "rush": 0.0235,
+        "rec": 0.2977
       },
       "usage": {
-        "carries": 408.2,
-        "goal_line_carries": 16.4,
-        "targets": 71.6,
-        "red_zone_targets": 2.6,
-        "prior_rush_tds": 10.0,
-        "prior_rec_tds": 2.0
+        "carries": 3.8,
+        "goal_line_carries": 0.0,
+        "targets": 235.2,
+        "red_zone_targets": 46.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 15.6
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5828,
-          "implied_points": 24.25,
+          "value": 2.5204,
+          "implied_points": 23.75,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.3955,
-          "observed": 0.4009,
-          "n_tds": 43.4
+          "value": 0.423,
+          "observed": 0.4347,
+          "n_tds": 79.6
         },
         "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.331,
+          "value": 1.0281,
+          "per_game": 0.975,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 1.1514,
-          "per_game": 1.81,
+          "value": 1.1161,
+          "per_game": 1.736,
           "n_games": 24.2
         },
         "game_line": {
           "total": 51.5,
-          "spread": 3.0,
-          "implied_team_runs": 24.25
+          "spread": 4.0,
+          "implied_team_runs": 23.75
         }
       },
-      "break_even_american": -127,
+      "break_even_american": 151,
       "odds": {
-        "best_price_decimal": 1.5,
-        "best_price_american": -200,
-        "best_book": "BetMGM",
-        "implied_prob": 0.6667,
-        "fair_prob": 0.6462,
+        "best_price_decimal": 1.96,
+        "best_price_american": -104,
+        "best_book": "BetRivers",
+        "implied_prob": 0.5102,
+        "fair_prob": 0.5031,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.1594,
-        "edge_vs_fair": -0.0858
+        "ev_per_dollar": -0.2181,
+        "edge_vs_fair": -0.1042
       }
     },
     {
-      "player_id": "00-0036997",
-      "name": "Javonte Williams",
-      "position": "RB",
-      "team": "DAL",
-      "opponent": "JAX",
-      "home": true,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.65693,
-      "lambda_rush": 0.49899,
-      "lambda_rec": 0.15794,
-      "prob": 0.48156,
-      "expected_tds": 0.6569,
-      "team_expected_off_tds": 2.895,
-      "team_expected_rush_tds": 1.143,
-      "team_expected_rec_tds": 1.751,
-      "shares": {
-        "rush": 0.5455,
-        "rec": 0.1002
-      },
-      "usage": {
-        "carries": 397.2,
-        "goal_line_carries": 41.0,
-        "targets": 71.6,
-        "red_zone_targets": 14.2,
-        "prior_rush_tds": 18.6,
-        "prior_rec_tds": 4.2
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.8947,
-          "implied_points": 26.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.395,
-          "observed": 0.3979,
-          "n_tds": 77.4
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.612,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 0.9003,
-          "per_game": 1.281,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": 3.0,
-          "implied_team_runs": 26.75
-        }
-      },
-      "break_even_american": 108,
-      "odds": {
-        "best_price_decimal": 1.57,
-        "best_price_american": -175,
-        "best_book": "BetMGM",
-        "implied_prob": 0.6369,
-        "fair_prob": 0.6374,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.244,
-        "edge_vs_fair": -0.1559
-      }
-    },
-    {
-      "player_id": "00-0033280",
-      "name": "Christian McCaffrey",
-      "position": "RB",
-      "team": "SF",
-      "opponent": "KC",
+      "player_id": "00-0037838",
+      "name": "Isaiah Likely",
+      "position": "TE",
+      "team": "NYG",
+      "opponent": "DET",
       "home": false,
-      "game_id": "2026_16_SF_KC",
-      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
-      "confidence": "high",
+      "confidence": "medium",
       "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.60581,
-      "lambda_rush": 0.35533,
-      "lambda_rec": 0.25048,
-      "prob": 0.45437,
-      "expected_tds": 0.6058,
+      "changed_teams": true,
+      "lambda": 0.45384,
+      "lambda_rush": 0.02514,
+      "lambda_rec": 0.4287,
+      "prob": 0.36482,
+      "expected_tds": 0.4538,
       "team_expected_off_tds": 2.676,
-      "team_expected_rush_tds": 0.927,
-      "team_expected_rec_tds": 1.749,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
       "shares": {
-        "rush": 0.4591,
-        "rec": 0.179
+        "rush": 0.0229,
+        "rec": 0.2332
       },
       "usage": {
-        "carries": 372.6,
-        "goal_line_carries": 29.0,
-        "targets": 155.39999999999998,
-        "red_zone_targets": 29.0,
-        "prior_rush_tds": 17.0,
-        "prior_rec_tds": 10.2
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 135.6,
+        "red_zone_targets": 21.6,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 9.6
       },
       "factors": {
         "team_off_tds": {
@@ -325,2071 +226,1268 @@
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.3464,
-          "observed": 0.3342,
-          "n_tds": 80.8
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
         },
         "opp_rush": {
-          "value": 0.8348,
-          "per_game": 0.719,
+          "value": 0.9346,
+          "per_game": 0.851,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 0.8,
-          "per_game": 0.901,
+          "value": 1.2259,
+          "per_game": 1.967,
           "n_games": 24.2
         },
         "game_line": {
-          "total": 47.5,
-          "spread": -2.5,
+          "total": 52.5,
+          "spread": 2.5,
           "implied_team_runs": 25.0
         }
       },
-      "break_even_american": 120,
+      "break_even_american": 174,
       "odds": {
-        "best_price_decimal": 1.62,
-        "best_price_american": -161,
-        "best_book": "BetMGM",
-        "implied_prob": 0.6173,
-        "fair_prob": 0.5952,
+        "best_price_decimal": 2.6,
+        "best_price_american": 160,
+        "best_book": "DraftKings",
+        "implied_prob": 0.3846,
+        "fair_prob": 0.3774,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.2639,
-        "edge_vs_fair": -0.1408
+        "ev_per_dollar": -0.0515,
+        "edge_vs_fair": -0.0125
       }
     },
     {
-      "player_id": "00-0040719",
-      "name": "Bhayshul Tuten",
+      "player_id": "00-0040715",
+      "name": "Cam Skattebo",
       "position": "RB",
-      "team": "JAX",
-      "opponent": "DAL",
+      "team": "NYG",
+      "opponent": "DET",
       "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.53968,
-      "lambda_rush": 0.40141,
-      "lambda_rec": 0.13827,
-      "prob": 0.41707,
-      "expected_tds": 0.5397,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
+      "lambda": 0.4295,
+      "lambda_rush": 0.31564,
+      "lambda_rec": 0.11387,
+      "prob": 0.34917,
+      "expected_tds": 0.4295,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
       "shares": {
-        "rush": 0.2357,
-        "rec": 0.0597
+        "rush": 0.287,
+        "rec": 0.0619
       },
       "usage": {
-        "carries": 249.4,
-        "goal_line_carries": 15.8,
-        "targets": 34.4,
-        "red_zone_targets": 5.2,
-        "prior_rush_tds": 10.0,
-        "prior_rec_tds": 4.2
+        "carries": 233.2,
+        "goal_line_carries": 12.0,
+        "targets": 46.2,
+        "red_zone_targets": 4.4,
+        "prior_rush_tds": 8.0,
+        "prior_rec_tds": 1.2
       },
       "factors": {
         "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
+          "value": 2.6763,
+          "implied_points": 25.0,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
         },
         "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
+          "value": 0.9346,
+          "per_game": 0.851,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
+          "value": 1.2259,
+          "per_game": 1.967,
           "n_games": 24.2
         },
         "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 140,
-      "odds": {
-        "best_price_decimal": 1.54,
-        "best_price_american": -185,
-        "best_book": "FanDuel",
-        "implied_prob": 0.6494,
-        "fair_prob": 0.6228,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.3577,
-        "edge_vs_fair": -0.2057
-      }
-    },
-    {
-      "player_id": "00-0038134",
-      "name": "Kenneth Walker III",
-      "position": "RB",
-      "team": "KC",
-      "opponent": "SF",
-      "home": true,
-      "game_id": "2026_16_SF_KC",
-      "kickoff_utc": "2026-12-27T21:25:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.51634,
-      "lambda_rush": 0.35918,
-      "lambda_rec": 0.15715,
-      "prob": 0.4033,
-      "expected_tds": 0.5163,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.917,
-      "team_expected_rec_tds": 1.448,
-      "shares": {
-        "rush": 0.4898,
-        "rec": 0.1019
-      },
-      "usage": {
-        "carries": 355.6,
-        "goal_line_carries": 23.8,
-        "targets": 68.6,
-        "red_zone_targets": 12.8,
-        "prior_rush_tds": 13.0,
-        "prior_rec_tds": 4.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3877,
-          "observed": 0.3883,
-          "n_tds": 61.8
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.57,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.0651,
-          "per_game": 1.628,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 47.5,
+          "total": 52.5,
           "spread": 2.5,
-          "implied_team_runs": 22.5
+          "implied_team_runs": 25.0
         }
       },
-      "break_even_american": 148,
-      "odds": {
-        "best_price_decimal": 1.65,
-        "best_price_american": -154,
-        "best_book": "BetMGM",
-        "implied_prob": 0.6061,
-        "fair_prob": 0.6009,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.3346,
-        "edge_vs_fair": -0.1976
-      }
-    },
-    {
-      "player_id": "00-0038606",
-      "name": "Parker Washington",
-      "position": "WR",
-      "team": "JAX",
-      "opponent": "DAL",
-      "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.50505,
-      "lambda_rush": 0.02905,
-      "lambda_rec": 0.476,
-      "prob": 0.39652,
-      "expected_tds": 0.505,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
-      "shares": {
-        "rush": 0.0171,
-        "rec": 0.2056
-      },
-      "usage": {
-        "carries": 6.2,
-        "goal_line_carries": 0.6,
-        "targets": 147.2,
-        "red_zone_targets": 25.6,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 9.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 152,
-      "odds": {
-        "best_price_decimal": 2.05,
-        "best_price_american": 105,
-        "best_book": "FanDuel",
-        "implied_prob": 0.4878,
-        "fair_prob": 0.4717,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.1871,
-        "edge_vs_fair": -0.0752
-      }
-    },
-    {
-      "player_id": "00-0039338",
-      "name": "Brock Bowers",
-      "position": "TE",
-      "team": "LV",
-      "opponent": "TEN",
-      "home": true,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.4773,
-      "lambda_rush": 0.02086,
-      "lambda_rec": 0.45644,
-      "prob": 0.37954,
-      "expected_tds": 0.4773,
-      "team_expected_off_tds": 2.957,
-      "team_expected_rush_tds": 0.785,
-      "team_expected_rec_tds": 2.172,
-      "shares": {
-        "rush": 0.0213,
-        "rec": 0.2025
-      },
-      "usage": {
-        "carries": 2.2,
-        "goal_line_carries": 0.0,
-        "targets": 141.2,
-        "red_zone_targets": 23.799999999999997,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 10.2
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.9571,
-          "implied_points": 27.25,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.2655,
-          "observed": 0.2041,
-          "n_tds": 49.0
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.512,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.0376,
-          "per_game": 1.57,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 51.5,
-          "spread": -3.0,
-          "implied_team_runs": 27.25
-        }
-      },
-      "break_even_american": 163,
-      "odds": {
-        "best_price_decimal": 2.0,
-        "best_price_american": 100,
-        "best_book": "BetMGM",
-        "implied_prob": 0.5,
-        "fair_prob": 0.5155,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.2409,
-        "edge_vs_fair": -0.136
-      }
-    },
-    {
-      "player_id": "00-0034960",
-      "name": "Jakobi Meyers",
-      "position": "WR",
-      "team": "JAX",
-      "opponent": "DAL",
-      "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.47585,
-      "lambda_rush": 0.02886,
-      "lambda_rec": 0.44699,
-      "prob": 0.37864,
-      "expected_tds": 0.4759,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
-      "shares": {
-        "rush": 0.0169,
-        "rec": 0.1931
-      },
-      "usage": {
-        "carries": 5.0,
-        "goal_line_carries": 0.6,
-        "targets": 159.0,
-        "red_zone_targets": 30.0,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 4.8
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 164,
-      "odds": {
-        "best_price_decimal": 2.8,
-        "best_price_american": 180,
-        "best_book": "BetMGM",
-        "implied_prob": 0.3571,
-        "fair_prob": 0.3664,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 0.0602,
-        "edge_vs_fair": 0.0122
-      }
-    },
-    {
-      "player_id": "00-0036358",
-      "name": "CeeDee Lamb",
-      "position": "WR",
-      "team": "DAL",
-      "opponent": "JAX",
-      "home": true,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.47277,
-      "lambda_rush": 0.02085,
-      "lambda_rec": 0.45192,
-      "prob": 0.37673,
-      "expected_tds": 0.4728,
-      "team_expected_off_tds": 2.895,
-      "team_expected_rush_tds": 1.143,
-      "team_expected_rec_tds": 1.751,
-      "shares": {
-        "rush": 0.0228,
-        "rec": 0.2866
-      },
-      "usage": {
-        "carries": 2.6,
-        "goal_line_carries": 0.0,
-        "targets": 228.2,
-        "red_zone_targets": 38.2,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 11.8
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.8947,
-          "implied_points": 26.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.395,
-          "observed": 0.3979,
-          "n_tds": 77.4
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.612,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 0.9003,
-          "per_game": 1.281,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": 3.0,
-          "implied_team_runs": 26.75
-        }
-      },
-      "break_even_american": 165,
-      "odds": {
-        "best_price_decimal": 1.87,
-        "best_price_american": -115,
-        "best_book": "BetMGM",
-        "implied_prob": 0.5348,
-        "fair_prob": 0.5198,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.2955,
-        "edge_vs_fair": -0.1431
-      }
-    },
-    {
-      "player_id": "00-0038563",
-      "name": "Tre Tucker",
-      "position": "WR",
-      "team": "LV",
-      "opponent": "TEN",
-      "home": true,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.43296,
-      "lambda_rush": 0.02109,
-      "lambda_rec": 0.41188,
-      "prob": 0.35142,
-      "expected_tds": 0.433,
-      "team_expected_off_tds": 2.957,
-      "team_expected_rush_tds": 0.785,
-      "team_expected_rec_tds": 2.172,
-      "shares": {
-        "rush": 0.0215,
-        "rec": 0.1828
-      },
-      "usage": {
-        "carries": 9.6,
-        "goal_line_carries": 0.0,
-        "targets": 134.2,
-        "red_zone_targets": 14.0,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 9.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.9571,
-          "implied_points": 27.25,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.2655,
-          "observed": 0.2041,
-          "n_tds": 49.0
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.512,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.0376,
-          "per_game": 1.57,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 51.5,
-          "spread": -3.0,
-          "implied_team_runs": 27.25
-        }
-      },
-      "break_even_american": 185,
-      "odds": {
-        "best_price_decimal": 3.6,
-        "best_price_american": 260,
-        "best_book": "BetMGM",
-        "implied_prob": 0.2778,
-        "fair_prob": 0.2775,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 0.2651,
-        "edge_vs_fair": 0.074
-      }
-    },
-    {
-      "player_id": "00-0037247",
-      "name": "George Pickens",
-      "position": "WR",
-      "team": "DAL",
-      "opponent": "JAX",
-      "home": true,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.42778,
-      "lambda_rush": 0.02131,
-      "lambda_rec": 0.40647,
-      "prob": 0.34805,
-      "expected_tds": 0.4278,
-      "team_expected_off_tds": 2.895,
-      "team_expected_rush_tds": 1.143,
-      "team_expected_rec_tds": 1.751,
-      "shares": {
-        "rush": 0.0233,
-        "rec": 0.2578
-      },
-      "usage": {
-        "carries": 1.0,
-        "goal_line_carries": 0.0,
-        "targets": 199.8,
-        "red_zone_targets": 29.4,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 11.399999999999999
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.8947,
-          "implied_points": 26.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.395,
-          "observed": 0.3979,
-          "n_tds": 77.4
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.612,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 0.9003,
-          "per_game": 1.281,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": 3.0,
-          "implied_team_runs": 26.75
-        }
-      },
-      "break_even_american": 187,
+      "break_even_american": 186,
       "odds": {
         "best_price_decimal": 2.35,
         "best_price_american": 135,
-        "best_book": "BetRivers",
+        "best_book": "DraftKings",
         "implied_prob": 0.4255,
-        "fair_prob": 0.4241,
+        "fair_prob": 0.4058,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.1821,
-        "edge_vs_fair": -0.076
+        "ev_per_dollar": -0.1795,
+        "edge_vs_fair": -0.0566
       }
     },
     {
-      "player_id": "00-0040170",
-      "name": "Elic Ayomanor",
+      "player_id": "00-0039337",
+      "name": "Malik Nabers",
       "position": "WR",
-      "team": "TEN",
-      "opponent": "LV",
+      "team": "NYG",
+      "opponent": "DET",
       "home": false,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.41111,
-      "lambda_rush": 0.02691,
-      "lambda_rec": 0.3842,
-      "prob": 0.33709,
-      "expected_tds": 0.4111,
-      "team_expected_off_tds": 2.583,
-      "team_expected_rush_tds": 1.021,
-      "team_expected_rec_tds": 1.561,
+      "lambda": 0.40282,
+      "lambda_rush": 0.02514,
+      "lambda_rec": 0.37768,
+      "prob": 0.33157,
+      "expected_tds": 0.4028,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
       "shares": {
-        "rush": 0.0211,
-        "rec": 0.2137
-      },
-      "usage": {
-        "carries": 1.0,
-        "goal_line_carries": 0.0,
-        "targets": 108.4,
-        "red_zone_targets": 17.8,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 6.4
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.5828,
-          "implied_points": 24.25,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3955,
-          "observed": 0.4009,
-          "n_tds": 43.4
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.331,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.1514,
-          "per_game": 1.81,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 51.5,
-          "spread": 3.0,
-          "implied_team_runs": 24.25
-        }
-      },
-      "break_even_american": 197,
-      "odds": {
-        "best_price_decimal": 3.1,
-        "best_price_american": 210,
-        "best_book": "DraftKings",
-        "implied_prob": 0.3226,
-        "fair_prob": 0.3043,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 0.045,
-        "edge_vs_fair": 0.0328
-      }
-    },
-    {
-      "player_id": "00-0036158",
-      "name": "J.K. Dobbins",
-      "position": "RB",
-      "team": "JAX",
-      "opponent": "DAL",
-      "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "medium",
-      "rookie": false,
-      "changed_teams": true,
-      "lambda": 0.3943,
-      "lambda_rush": 0.33798,
-      "lambda_rec": 0.05632,
-      "prob": 0.32584,
-      "expected_tds": 0.3943,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
-      "shares": {
-        "rush": 0.1984,
-        "rec": 0.0243
-      },
-      "usage": {
-        "carries": 213.8,
-        "goal_line_carries": 12.2,
-        "targets": 19.4,
-        "red_zone_targets": 1.0,
-        "prior_rush_tds": 6.4,
-        "prior_rec_tds": 0.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 207,
-      "odds": {
-        "best_price_decimal": 3.8,
-        "best_price_american": 280,
-        "best_book": "FanDuel",
-        "implied_prob": 0.2632,
-        "fair_prob": 0.2585,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 0.2382,
-        "edge_vs_fair": 0.0674
-      }
-    },
-    {
-      "player_id": "00-0038611",
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "team": "JAX",
-      "opponent": "DAL",
-      "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.37254,
-      "lambda_rush": 0.32606,
-      "lambda_rec": 0.04647,
-      "prob": 0.31102,
-      "expected_tds": 0.3725,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
-      "shares": {
-        "rush": 0.1914,
-        "rec": 0.0201
-      },
-      "usage": {
-        "carries": 153.2,
-        "goal_line_carries": 18.4,
-        "targets": 10.4,
-        "red_zone_targets": 1.6,
-        "prior_rush_tds": 10.6,
-        "prior_rec_tds": 0.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 222,
-      "odds": {
-        "best_price_decimal": 7.5,
-        "best_price_american": 650,
-        "best_book": "DraftKings",
-        "implied_prob": 0.1333,
-        "fair_prob": 0.1324,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 1.3327,
-        "edge_vs_fair": 0.1786
-      }
-    },
-    {
-      "player_id": "00-0030506",
-      "name": "Travis Kelce",
-      "position": "TE",
-      "team": "KC",
-      "opponent": "SF",
-      "home": true,
-      "game_id": "2026_16_SF_KC",
-      "kickoff_utc": "2026-12-27T21:25:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.34052,
-      "lambda_rush": 0.01712,
-      "lambda_rec": 0.3234,
-      "prob": 0.2886,
-      "expected_tds": 0.3405,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.917,
-      "team_expected_rec_tds": 1.448,
-      "shares": {
-        "rush": 0.0233,
-        "rec": 0.2097
-      },
-      "usage": {
-        "carries": 1.6,
-        "goal_line_carries": 1.6,
-        "targets": 155.39999999999998,
-        "red_zone_targets": 17.8,
-        "prior_rush_tds": 1.0,
-        "prior_rec_tds": 8.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3877,
-          "observed": 0.3883,
-          "n_tds": 61.8
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.57,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.0651,
-          "per_game": 1.628,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 47.5,
-          "spread": 2.5,
-          "implied_team_runs": 22.5
-        }
-      },
-      "break_even_american": 247,
-      "odds": {
-        "best_price_decimal": 2.75,
-        "best_price_american": 175,
-        "best_book": "DraftKings",
-        "implied_prob": 0.3636,
-        "fair_prob": 0.3494,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.2064,
-        "edge_vs_fair": -0.0608
-      }
-    },
-    {
-      "player_id": "00-0039893",
-      "name": "Brian Thomas Jr.",
-      "position": "WR",
-      "team": "JAX",
-      "opponent": "DAL",
-      "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.31193,
-      "lambda_rush": 0.02844,
-      "lambda_rec": 0.28349,
-      "prob": 0.26797,
-      "expected_tds": 0.3119,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
-      "shares": {
-        "rush": 0.0167,
-        "rec": 0.1225
-      },
-      "usage": {
-        "carries": 1.7999999999999998,
-        "goal_line_carries": 0.0,
-        "targets": 94.6,
-        "red_zone_targets": 12.2,
-        "prior_rush_tds": 0.6,
-        "prior_rec_tds": 4.2
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 273,
-      "odds": {
-        "best_price_decimal": 5.75,
-        "best_price_american": 475,
-        "best_book": "BetMGM",
-        "implied_prob": 0.1739,
-        "fair_prob": 0.1788,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 0.5408,
-        "edge_vs_fair": 0.0891
-      }
-    },
-    {
-      "player_id": "00-0041438",
-      "name": "Carnell Tate",
-      "position": "WR",
-      "team": "TEN",
-      "opponent": "LV",
-      "home": false,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
-      "week": 16,
-      "confidence": "low",
-      "rookie": true,
-      "changed_teams": false,
-      "lambda": 0.30057,
-      "lambda_rush": 0.0274,
-      "lambda_rec": 0.27317,
-      "prob": 0.2596,
-      "expected_tds": 0.3006,
-      "team_expected_off_tds": 2.583,
-      "team_expected_rush_tds": 1.021,
-      "team_expected_rec_tds": 1.561,
-      "shares": {
-        "rush": 0.0215,
-        "rec": 0.152
+        "rush": 0.0229,
+        "rec": 0.2055
       },
       "usage": {
         "carries": 0.0,
         "goal_line_carries": 0.0,
-        "targets": 88.0,
-        "red_zone_targets": 6.0,
+        "targets": 148.0,
+        "red_zone_targets": 17.4,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 5.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.6763,
+          "implied_points": 25.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
+        },
+        "opp_rush": {
+          "value": 0.9346,
+          "per_game": 0.851,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.2259,
+          "per_game": 1.967,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
+        }
+      },
+      "break_even_american": 202,
+      "odds": {
+        "best_price_decimal": 2.7,
+        "best_price_american": 170,
+        "best_book": "BetMGM",
+        "implied_prob": 0.3704,
+        "fair_prob": 0.3628,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.1048,
+        "edge_vs_fair": -0.0313
+      }
+    },
+    {
+      "player_id": "00-0037240",
+      "name": "Jameson Williams",
+      "position": "WR",
+      "team": "DET",
+      "opponent": "NYG",
+      "home": true,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.34502,
+      "lambda_rush": 0.02827,
+      "lambda_rec": 0.31675,
+      "prob": 0.2918,
+      "expected_tds": 0.345,
+      "team_expected_off_tds": 2.52,
+      "team_expected_rush_tds": 1.066,
+      "team_expected_rec_tds": 1.454,
+      "shares": {
+        "rush": 0.0258,
+        "rec": 0.1951
+      },
+      "usage": {
+        "carries": 7.6,
+        "goal_line_carries": 1.0,
+        "targets": 147.2,
+        "red_zone_targets": 18.4,
+        "prior_rush_tds": 1.0,
+        "prior_rec_tds": 11.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.5204,
+          "implied_points": 23.75,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.423,
+          "observed": 0.4347,
+          "n_tds": 79.6
+        },
+        "opp_rush": {
+          "value": 1.0281,
+          "per_game": 0.975,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.1161,
+          "per_game": 1.736,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 51.5,
+          "spread": 4.0,
+          "implied_team_runs": 23.75
+        }
+      },
+      "break_even_american": 243,
+      "odds": {
+        "best_price_decimal": 2.45,
+        "best_price_american": 145,
+        "best_book": "BetMGM",
+        "implied_prob": 0.4082,
+        "fair_prob": 0.3931,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.2851,
+        "edge_vs_fair": -0.1013
+      }
+    },
+    {
+      "player_id": "00-0035250",
+      "name": "Devin Singletary",
+      "position": "RB",
+      "team": "NYG",
+      "opponent": "DET",
+      "home": false,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.29383,
+      "lambda_rush": 0.20381,
+      "lambda_rec": 0.09002,
+      "prob": 0.2546,
+      "expected_tds": 0.2938,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
+      "shares": {
+        "rush": 0.1853,
+        "rec": 0.049
+      },
+      "usage": {
+        "carries": 132.39999999999998,
+        "goal_line_carries": 9.0,
+        "targets": 27.4,
+        "red_zone_targets": 5.2,
+        "prior_rush_tds": 4.0,
+        "prior_rec_tds": 2.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.6763,
+          "implied_points": 25.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
+        },
+        "opp_rush": {
+          "value": 0.9346,
+          "per_game": 0.851,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.2259,
+          "per_game": 1.967,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
+        }
+      },
+      "break_even_american": 293,
+      "odds": {
+        "best_price_decimal": 23.0,
+        "best_price_american": 2200,
+        "best_book": "FanDuel",
+        "implied_prob": 0.0435,
+        "fair_prob": 0.048,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 4.8558,
+        "edge_vs_fair": 0.2066
+      }
+    },
+    {
+      "player_id": "00-0039384",
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "team": "NYG",
+      "opponent": "DET",
+      "home": false,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.27511,
+      "lambda_rush": 0.16398,
+      "lambda_rec": 0.11112,
+      "prob": 0.24051,
+      "expected_tds": 0.2751,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
+      "shares": {
+        "rush": 0.1491,
+        "rec": 0.0604
+      },
+      "usage": {
+        "carries": 140.6,
+        "goal_line_carries": 3.2,
+        "targets": 37.8,
+        "red_zone_targets": 4.0,
+        "prior_rush_tds": 4.2,
+        "prior_rec_tds": 2.2
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.6763,
+          "implied_points": 25.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
+        },
+        "opp_rush": {
+          "value": 0.9346,
+          "per_game": 0.851,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.2259,
+          "per_game": 1.967,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
+        }
+      },
+      "break_even_american": 316,
+      "odds": {
+        "best_price_decimal": 4.8,
+        "best_price_american": 380,
+        "best_book": "DraftKings",
+        "implied_prob": 0.2083,
+        "fair_prob": 0.1965,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 0.1544,
+        "edge_vs_fair": 0.044
+      }
+    },
+    {
+      "player_id": "00-0039065",
+      "name": "Sam LaPorta",
+      "position": "TE",
+      "team": "DET",
+      "opponent": "NYG",
+      "home": true,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.25298,
+      "lambda_rush": 0.02664,
+      "lambda_rec": 0.22634,
+      "prob": 0.22352,
+      "expected_tds": 0.253,
+      "team_expected_off_tds": 2.52,
+      "team_expected_rush_tds": 1.066,
+      "team_expected_rec_tds": 1.454,
+      "shares": {
+        "rush": 0.0243,
+        "rec": 0.1394
+      },
+      "usage": {
+        "carries": 1.0,
+        "goal_line_carries": 0.0,
+        "targets": 112.4,
+        "red_zone_targets": 18.6,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 5.8
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.5204,
+          "implied_points": 23.75,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.423,
+          "observed": 0.4347,
+          "n_tds": 79.6
+        },
+        "opp_rush": {
+          "value": 1.0281,
+          "per_game": 0.975,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.1161,
+          "per_game": 1.736,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 51.5,
+          "spread": 4.0,
+          "implied_team_runs": 23.75
+        }
+      },
+      "break_even_american": 347,
+      "odds": {
+        "best_price_decimal": 2.4,
+        "best_price_american": 140,
+        "best_book": "BetMGM",
+        "implied_prob": 0.4167,
+        "fair_prob": 0.4014,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.4636,
+        "edge_vs_fair": -0.1779
+      }
+    },
+    {
+      "player_id": "00-0039847",
+      "name": "Theo Johnson",
+      "position": "TE",
+      "team": "NYG",
+      "opponent": "DET",
+      "home": false,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.20823,
+      "lambda_rush": 0.02514,
+      "lambda_rec": 0.18309,
+      "prob": 0.18798,
+      "expected_tds": 0.2082,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
+      "shares": {
+        "rush": 0.0229,
+        "rec": 0.0996
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 57.4,
+        "red_zone_targets": 9.4,
         "prior_rush_tds": 0.0,
         "prior_rec_tds": 4.0
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5828,
-          "implied_points": 24.25,
+          "value": 2.6763,
+          "implied_points": 25.0,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.3955,
-          "observed": 0.4009,
-          "n_tds": 43.4
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
         },
         "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.331,
+          "value": 0.9346,
+          "per_game": 0.851,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 1.1514,
-          "per_game": 1.81,
+          "value": 1.2259,
+          "per_game": 1.967,
           "n_games": 24.2
         },
         "game_line": {
-          "total": 51.5,
-          "spread": 3.0,
-          "implied_team_runs": 24.25
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
         }
       },
-      "break_even_american": 285,
+      "break_even_american": 432,
+      "odds": {
+        "best_price_decimal": 18.5,
+        "best_price_american": 1750,
+        "best_book": "BetMGM",
+        "implied_prob": 0.0541,
+        "fair_prob": 0.0555,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 2.4776,
+        "edge_vs_fair": 0.1325
+      }
+    },
+    {
+      "player_id": "00-0036309",
+      "name": "Darnell Mooney",
+      "position": "WR",
+      "team": "NYG",
+      "opponent": "DET",
+      "home": false,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.20333,
+      "lambda_rush": 0.02372,
+      "lambda_rec": 0.17961,
+      "prob": 0.18399,
+      "expected_tds": 0.2033,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
+      "shares": {
+        "rush": 0.0216,
+        "rec": 0.0977
+      },
+      "usage": {
+        "carries": 5.0,
+        "goal_line_carries": 0.0,
+        "targets": 86.19999999999999,
+        "red_zone_targets": 5.8,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.6763,
+          "implied_points": 25.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
+        },
+        "opp_rush": {
+          "value": 0.9346,
+          "per_game": 0.851,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.2259,
+          "per_game": 1.967,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
+        }
+      },
+      "break_even_american": 444,
       "odds": null
     },
     {
-      "player_id": "00-0038935",
-      "name": "Brenton Strange",
-      "position": "TE",
-      "team": "JAX",
-      "opponent": "DAL",
+      "player_id": "00-0041042",
+      "name": "Malachi Fields",
+      "position": "WR",
+      "team": "NYG",
+      "opponent": "DET",
       "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
-      "confidence": "high",
-      "rookie": false,
+      "confidence": "low",
+      "rookie": true,
       "changed_teams": false,
-      "lambda": 0.29088,
-      "lambda_rush": 0.02932,
-      "lambda_rec": 0.26156,
-      "prob": 0.25239,
-      "expected_tds": 0.2909,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
+      "lambda": 0.18845,
+      "lambda_rush": 0.02514,
+      "lambda_rec": 0.16331,
+      "prob": 0.17176,
+      "expected_tds": 0.1885,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
       "shares": {
-        "rush": 0.0172,
-        "rec": 0.113
+        "rush": 0.0229,
+        "rec": 0.0888
       },
       "usage": {
         "carries": 0.0,
         "goal_line_carries": 0.0,
-        "targets": 87.0,
-        "red_zone_targets": 12.0,
+        "targets": 65.0,
+        "red_zone_targets": 6.0,
         "prior_rush_tds": 0.0,
-        "prior_rec_tds": 3.8
+        "prior_rec_tds": 2.0
       },
       "factors": {
         "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
+          "value": 2.6763,
+          "implied_points": 25.0,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
         },
         "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
+          "value": 0.9346,
+          "per_game": 0.851,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
+          "value": 1.2259,
+          "per_game": 1.967,
           "n_games": 24.2
         },
         "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
         }
       },
-      "break_even_american": 296,
+      "break_even_american": 482,
       "odds": {
-        "best_price_decimal": 4.33,
-        "best_price_american": 333,
-        "best_book": "BetMGM",
-        "implied_prob": 0.2309,
-        "fair_prob": 0.2247,
+        "best_price_decimal": 5.5,
+        "best_price_american": 450,
+        "best_book": "DraftKings",
+        "implied_prob": 0.1818,
+        "fair_prob": 0.1926,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": 0.0928,
-        "edge_vs_fair": 0.0276
+        "ev_per_dollar": -0.0553,
+        "edge_vs_fair": -0.0209
       }
     },
     {
-      "player_id": "00-0040584",
-      "name": "Gunnar Helm",
-      "position": "TE",
-      "team": "TEN",
-      "opponent": "LV",
-      "home": false,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "player_id": "00-0040669",
+      "name": "Isaac TeSlaa",
+      "position": "WR",
+      "team": "DET",
+      "opponent": "NYG",
+      "home": true,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.28632,
-      "lambda_rush": 0.0274,
-      "lambda_rec": 0.25892,
-      "prob": 0.24898,
-      "expected_tds": 0.2863,
-      "team_expected_off_tds": 2.583,
-      "team_expected_rush_tds": 1.021,
-      "team_expected_rec_tds": 1.561,
+      "lambda": 0.16358,
+      "lambda_rush": 0.02713,
+      "lambda_rec": 0.13644,
+      "prob": 0.1509,
+      "expected_tds": 0.1636,
+      "team_expected_off_tds": 2.52,
+      "team_expected_rush_tds": 1.066,
+      "team_expected_rec_tds": 1.454,
       "shares": {
-        "rush": 0.0215,
-        "rec": 0.144
+        "rush": 0.0248,
+        "rec": 0.0841
       },
       "usage": {
         "carries": 0.0,
         "goal_line_carries": 0.0,
-        "targets": 90.0,
-        "red_zone_targets": 14.8,
+        "targets": 52.2,
+        "red_zone_targets": 16.6,
         "prior_rush_tds": 0.0,
-        "prior_rec_tds": 2.2
+        "prior_rec_tds": 5.6
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.5828,
-          "implied_points": 24.25,
+          "value": 2.5204,
+          "implied_points": 23.75,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.3955,
-          "observed": 0.4009,
-          "n_tds": 43.4
+          "value": 0.423,
+          "observed": 0.4347,
+          "n_tds": 79.6
         },
         "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.331,
+          "value": 1.0281,
+          "per_game": 0.975,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 1.1514,
-          "per_game": 1.81,
+          "value": 1.1161,
+          "per_game": 1.736,
           "n_games": 24.2
         },
         "game_line": {
           "total": 51.5,
-          "spread": 3.0,
-          "implied_team_runs": 24.25
+          "spread": 4.0,
+          "implied_team_runs": 23.75
         }
       },
-      "break_even_american": 302,
+      "break_even_american": 563,
       "odds": {
-        "best_price_decimal": 3.0,
-        "best_price_american": 200,
-        "best_book": "BetRivers",
-        "implied_prob": 0.3333,
-        "fair_prob": 0.3198,
-        "n_books": 6,
+        "best_price_decimal": 4.5,
+        "best_price_american": 350,
+        "best_book": "DraftKings",
+        "implied_prob": 0.2222,
+        "fair_prob": 0.2144,
+        "n_books": 5,
         "two_sided": false,
-        "ev_per_dollar": -0.2531,
-        "edge_vs_fair": -0.0708
+        "ev_per_dollar": -0.3209,
+        "edge_vs_fair": -0.0635
       }
     },
     {
-      "player_id": "00-0038997",
-      "name": "Josh Downs",
-      "position": "WR",
-      "team": "KC",
-      "opponent": "SF",
+      "player_id": "00-0037197",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "opponent": "NYG",
       "home": true,
-      "game_id": "2026_16_SF_KC",
-      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
       "confidence": "medium",
       "rookie": false,
       "changed_teams": true,
-      "lambda": 0.28621,
-      "lambda_rush": 0.01622,
-      "lambda_rec": 0.27,
-      "prob": 0.2489,
-      "expected_tds": 0.2862,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.917,
-      "team_expected_rec_tds": 1.448,
+      "lambda": 0.13367,
+      "lambda_rush": 0.09449,
+      "lambda_rec": 0.03918,
+      "prob": 0.12512,
+      "expected_tds": 0.1337,
+      "team_expected_off_tds": 2.52,
+      "team_expected_rush_tds": 1.066,
+      "team_expected_rec_tds": 1.454,
       "shares": {
-        "rush": 0.0221,
-        "rec": 0.1751
+        "rush": 0.0862,
+        "rec": 0.0241
       },
       "usage": {
-        "carries": 2.2,
+        "carries": 85.8,
         "goal_line_carries": 0.0,
-        "targets": 140.8,
-        "red_zone_targets": 20.0,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 4.4
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3877,
-          "observed": 0.3883,
-          "n_tds": 61.8
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.57,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.0651,
-          "per_game": 1.628,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 47.5,
-          "spread": 2.5,
-          "implied_team_runs": 22.5
-        }
-      },
-      "break_even_american": 302,
-      "odds": {
-        "best_price_decimal": 4.4,
-        "best_price_american": 340,
-        "best_book": "BetMGM",
-        "implied_prob": 0.2273,
-        "fair_prob": 0.2274,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 0.0952,
-        "edge_vs_fair": 0.0215
-      }
-    },
-    {
-      "player_id": "00-0039066",
-      "name": "Michael Mayer",
-      "position": "TE",
-      "team": "LV",
-      "opponent": "TEN",
-      "home": true,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.27263,
-      "lambda_rush": 0.02121,
-      "lambda_rec": 0.25142,
-      "prob": 0.23863,
-      "expected_tds": 0.2726,
-      "team_expected_off_tds": 2.957,
-      "team_expected_rush_tds": 0.785,
-      "team_expected_rec_tds": 2.172,
-      "shares": {
-        "rush": 0.0216,
-        "rec": 0.1116
-      },
-      "usage": {
-        "carries": 1.0,
-        "goal_line_carries": 0.0,
-        "targets": 99.0,
-        "red_zone_targets": 9.6,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 2.6
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.9571,
-          "implied_points": 27.25,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.2655,
-          "observed": 0.2041,
-          "n_tds": 49.0
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.512,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.0376,
-          "per_game": 1.57,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 51.5,
-          "spread": -3.0,
-          "implied_team_runs": 27.25
-        }
-      },
-      "break_even_american": 319,
-      "odds": {
-        "best_price_decimal": 3.5,
-        "best_price_american": 250,
-        "best_book": "BetOnline.ag",
-        "implied_prob": 0.2857,
-        "fair_prob": 0.2695,
-        "n_books": 1,
-        "two_sided": false,
-        "ev_per_dollar": -0.1648,
-        "edge_vs_fair": -0.0309
-      }
-    },
-    {
-      "player_id": "00-0040676",
-      "name": "Cam Ward",
-      "position": "QB",
-      "team": "TEN",
-      "opponent": "LV",
-      "home": false,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.26447,
-      "lambda_rush": 0.26447,
-      "lambda_rec": 0.0,
-      "prob": 0.23239,
-      "expected_tds": 0.2645,
-      "team_expected_off_tds": 2.583,
-      "team_expected_rush_tds": 1.021,
-      "team_expected_rec_tds": 1.561,
-      "shares": {
-        "rush": 0.2071,
-        "rec": 0.0
-      },
-      "usage": {
-        "carries": 68.8,
-        "goal_line_carries": 7.6,
-        "targets": 0.0,
-        "red_zone_targets": 0.0,
-        "prior_rush_tds": 6.2,
-        "prior_rec_tds": 0.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.5828,
-          "implied_points": 24.25,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3955,
-          "observed": 0.4009,
-          "n_tds": 43.4
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.331,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.1514,
-          "per_game": 1.81,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 51.5,
-          "spread": 3.0,
-          "implied_team_runs": 24.25
-        }
-      },
-      "break_even_american": 330,
-      "odds": {
-        "best_price_decimal": 3.8,
-        "best_price_american": 280,
-        "best_book": "DraftKings",
-        "implied_prob": 0.2632,
-        "fair_prob": 0.255,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.1169,
-        "edge_vs_fair": -0.0226
-      }
-    },
-    {
-      "player_id": "00-0039067",
-      "name": "Rashee Rice",
-      "position": "WR",
-      "team": "KC",
-      "opponent": "SF",
-      "home": true,
-      "game_id": "2026_16_SF_KC",
-      "kickoff_utc": "2026-12-27T21:25:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.25566,
-      "lambda_rush": 0.01714,
-      "lambda_rec": 0.23852,
-      "prob": 0.22559,
-      "expected_tds": 0.2557,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.917,
-      "team_expected_rec_tds": 1.448,
-      "shares": {
-        "rush": 0.0234,
-        "rec": 0.1547
-      },
-      "usage": {
-        "carries": 3.0,
-        "goal_line_carries": 1.2,
-        "targets": 111.4,
-        "red_zone_targets": 21.4,
+        "targets": 16.6,
+        "red_zone_targets": 2.4,
         "prior_rush_tds": 0.6,
-        "prior_rec_tds": 5.0
+        "prior_rec_tds": 0.6
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
+          "value": 2.5204,
+          "implied_points": 23.75,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.3877,
-          "observed": 0.3883,
-          "n_tds": 61.8
+          "value": 0.423,
+          "observed": 0.4347,
+          "n_tds": 79.6
         },
         "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.57,
+          "value": 1.0281,
+          "per_game": 0.975,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 1.0651,
-          "per_game": 1.628,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 47.5,
-          "spread": 2.5,
-          "implied_team_runs": 22.5
-        }
-      },
-      "break_even_american": 343,
-      "odds": {
-        "best_price_decimal": 4.33,
-        "best_price_american": 333,
-        "best_book": "BetMGM",
-        "implied_prob": 0.2309,
-        "fair_prob": 0.2358,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.0232,
-        "edge_vs_fair": -0.0103
-      }
-    },
-    {
-      "player_id": "00-0039410",
-      "name": "Ryan Flournoy",
-      "position": "WR",
-      "team": "DAL",
-      "opponent": "JAX",
-      "home": true,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.2356,
-      "lambda_rush": 0.0207,
-      "lambda_rec": 0.21491,
-      "prob": 0.20991,
-      "expected_tds": 0.2356,
-      "team_expected_off_tds": 2.895,
-      "team_expected_rush_tds": 1.143,
-      "team_expected_rec_tds": 1.751,
-      "shares": {
-        "rush": 0.0226,
-        "rec": 0.1363
-      },
-      "usage": {
-        "carries": 3.4,
-        "goal_line_carries": 0.0,
-        "targets": 100.6,
-        "red_zone_targets": 19.2,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 5.4
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.8947,
-          "implied_points": 26.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.395,
-          "observed": 0.3979,
-          "n_tds": 77.4
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.612,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 0.9003,
-          "per_game": 1.281,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": 3.0,
-          "implied_team_runs": 26.75
-        }
-      },
-      "break_even_american": 376,
-      "odds": {
-        "best_price_decimal": 4.4,
-        "best_price_american": 340,
-        "best_book": "BetMGM",
-        "implied_prob": 0.2273,
-        "fair_prob": 0.2358,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.0764,
-        "edge_vs_fair": -0.0259
-      }
-    },
-    {
-      "player_id": "00-0036971",
-      "name": "Trevor Lawrence",
-      "position": "QB",
-      "team": "JAX",
-      "opponent": "DAL",
-      "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.21342,
-      "lambda_rush": 0.21342,
-      "lambda_rec": 0.0,
-      "prob": 0.19218,
-      "expected_tds": 0.2134,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
-      "shares": {
-        "rush": 0.1253,
-        "rec": 0.0
-      },
-      "usage": {
-        "carries": 79.0,
-        "goal_line_carries": 7.6,
-        "targets": 0.0,
-        "red_zone_targets": 0.0,
-        "prior_rush_tds": 7.3999999999999995,
-        "prior_rec_tds": 0.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 420,
-      "odds": {
-        "best_price_decimal": 5.5,
-        "best_price_american": 450,
-        "best_book": "BetRivers",
-        "implied_prob": 0.1818,
-        "fair_prob": 0.2052,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 0.057,
-        "edge_vs_fair": -0.013
-      }
-    },
-    {
-      "player_id": "00-0041100",
-      "name": "Josh Cameron",
-      "position": "WR",
-      "team": "JAX",
-      "opponent": "DAL",
-      "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "low",
-      "rookie": true,
-      "changed_teams": false,
-      "lambda": 0.18171,
-      "lambda_rush": 0.02932,
-      "lambda_rec": 0.1524,
-      "prob": 0.16616,
-      "expected_tds": 0.1817,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
-      "shares": {
-        "rush": 0.0172,
-        "rec": 0.0658
-      },
-      "usage": {
-        "carries": 0.0,
-        "goal_line_carries": 0.0,
-        "targets": 45.0,
-        "red_zone_targets": 8.0,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 3.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 502,
-      "odds": {
-        "best_price_decimal": 5.75,
-        "best_price_american": 475,
-        "best_book": "BetMGM",
-        "implied_prob": 0.1739,
-        "fair_prob": 0.1965,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.0446,
-        "edge_vs_fair": -0.0304
-      }
-    },
-    {
-      "player_id": "00-0038115",
-      "name": "Daniel Bellinger",
-      "position": "TE",
-      "team": "TEN",
-      "opponent": "LV",
-      "home": false,
-      "game_id": "2026_16_TEN_LV",
-      "kickoff_utc": "2026-12-27T21:05:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.17967,
-      "lambda_rush": 0.0274,
-      "lambda_rec": 0.15227,
-      "prob": 0.16446,
-      "expected_tds": 0.1797,
-      "team_expected_off_tds": 2.583,
-      "team_expected_rush_tds": 1.021,
-      "team_expected_rec_tds": 1.561,
-      "shares": {
-        "rush": 0.0215,
-        "rec": 0.0847
-      },
-      "usage": {
-        "carries": 0.0,
-        "goal_line_carries": 0.0,
-        "targets": 44.6,
-        "red_zone_targets": 8.6,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 2.2
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.5828,
-          "implied_points": 24.25,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3955,
-          "observed": 0.4009,
-          "n_tds": 43.4
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.331,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.1514,
-          "per_game": 1.81,
+          "value": 1.1161,
+          "per_game": 1.736,
           "n_games": 24.2
         },
         "game_line": {
           "total": 51.5,
-          "spread": 3.0,
-          "implied_team_runs": 24.25
+          "spread": 4.0,
+          "implied_team_runs": 23.75
         }
       },
-      "break_even_american": 508,
-      "odds": {
-        "best_price_decimal": 7.25,
-        "best_price_american": 625,
-        "best_book": "BetMGM",
-        "implied_prob": 0.1379,
-        "fair_prob": 0.1348,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": 0.1923,
-        "edge_vs_fair": 0.0297
-      }
-    },
-    {
-      "player_id": "00-0041013",
-      "name": "Emmett Johnson",
-      "position": "RB",
-      "team": "KC",
-      "opponent": "SF",
-      "home": true,
-      "game_id": "2026_16_SF_KC",
-      "kickoff_utc": "2026-12-27T21:25:00+00:00",
-      "week": 16,
-      "confidence": "low",
-      "rookie": true,
-      "changed_teams": false,
-      "lambda": 0.16483,
-      "lambda_rush": 0.07917,
-      "lambda_rec": 0.08566,
-      "prob": 0.15196,
-      "expected_tds": 0.1648,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.917,
-      "team_expected_rec_tds": 1.448,
-      "shares": {
-        "rush": 0.108,
-        "rec": 0.0555
-      },
-      "usage": {
-        "carries": 94.0,
-        "goal_line_carries": 2.0,
-        "targets": 35.0,
-        "red_zone_targets": 3.0,
-        "prior_rush_tds": 3.0,
-        "prior_rec_tds": 3.0
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.3877,
-          "observed": 0.3883,
-          "n_tds": 61.8
-        },
-        "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.57,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.0651,
-          "per_game": 1.628,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 47.5,
-          "spread": 2.5,
-          "implied_team_runs": 22.5
-        }
-      },
-      "break_even_american": 558,
+      "break_even_american": 699,
       "odds": {
         "best_price_decimal": 8.5,
         "best_price_american": 750,
         "best_book": "DraftKings",
         "implied_prob": 0.1176,
-        "fair_prob": 0.1263,
-        "n_books": 6,
+        "fair_prob": 0.1179,
+        "n_books": 5,
         "two_sided": false,
-        "ev_per_dollar": 0.2917,
-        "edge_vs_fair": 0.0256
+        "ev_per_dollar": 0.0635,
+        "edge_vs_fair": 0.0072
       }
     },
     {
-      "player_id": "00-0033077",
-      "name": "Dak Prescott",
+      "player_id": "00-0031503",
+      "name": "Jameis Winston",
       "position": "QB",
-      "team": "DAL",
-      "opponent": "JAX",
-      "home": true,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "team": "NYG",
+      "opponent": "DET",
+      "home": false,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.15563,
-      "lambda_rush": 0.15563,
+      "lambda": 0.11288,
+      "lambda_rush": 0.11288,
       "lambda_rec": 0.0,
-      "prob": 0.14412,
-      "expected_tds": 0.1556,
-      "team_expected_off_tds": 2.895,
-      "team_expected_rush_tds": 1.143,
-      "team_expected_rec_tds": 1.751,
+      "prob": 0.10674,
+      "expected_tds": 0.1129,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
       "shares": {
-        "rush": 0.1701,
+        "rush": 0.1026,
         "rec": 0.0
       },
       "usage": {
-        "carries": 66.2,
-        "goal_line_carries": 11.4,
-        "targets": 0.0,
+        "carries": 29.0,
+        "goal_line_carries": 6.6,
+        "targets": 0.6,
         "red_zone_targets": 0.0,
-        "prior_rush_tds": 7.2,
+        "prior_rush_tds": 4.6,
+        "prior_rec_tds": 0.6
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.6763,
+          "implied_points": 25.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
+        },
+        "opp_rush": {
+          "value": 0.9346,
+          "per_game": 0.851,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.2259,
+          "per_game": 1.967,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
+        }
+      },
+      "break_even_american": 837,
+      "odds": {
+        "best_price_decimal": 3.8,
+        "best_price_american": 280,
+        "best_book": "DraftKings",
+        "implied_prob": 0.2632,
+        "fair_prob": 0.2621,
+        "n_books": 5,
+        "two_sided": false,
+        "ev_per_dollar": -0.5944,
+        "edge_vs_fair": -0.1553
+      }
+    },
+    {
+      "player_id": "00-0039364",
+      "name": "Sione Vaki",
+      "position": "RB",
+      "team": "DET",
+      "opponent": "NYG",
+      "home": true,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.10995,
+      "lambda_rush": 0.0749,
+      "lambda_rec": 0.03505,
+      "prob": 0.10412,
+      "expected_tds": 0.11,
+      "team_expected_off_tds": 2.52,
+      "team_expected_rush_tds": 1.066,
+      "team_expected_rec_tds": 1.454,
+      "shares": {
+        "rush": 0.0683,
+        "rec": 0.0216
+      },
+      "usage": {
+        "carries": 59.6,
+        "goal_line_carries": 1.0,
+        "targets": 16.0,
+        "red_zone_targets": 2.0,
+        "prior_rush_tds": 0.0,
         "prior_rec_tds": 0.0
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.8947,
-          "implied_points": 26.75,
+          "value": 2.5204,
+          "implied_points": 23.75,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.395,
-          "observed": 0.3979,
-          "n_tds": 77.4
+          "value": 0.423,
+          "observed": 0.4347,
+          "n_tds": 79.6
         },
         "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.612,
+          "value": 1.0281,
+          "per_game": 0.975,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 0.9003,
-          "per_game": 1.281,
+          "value": 1.1161,
+          "per_game": 1.736,
           "n_games": 24.2
         },
         "game_line": {
-          "total": 56.5,
-          "spread": 3.0,
-          "implied_team_runs": 26.75
+          "total": 51.5,
+          "spread": 4.0,
+          "implied_team_runs": 23.75
         }
       },
-      "break_even_american": 594,
+      "break_even_american": 860,
       "odds": {
-        "best_price_decimal": 5.75,
-        "best_price_american": 475,
-        "best_book": "BetMGM",
-        "implied_prob": 0.1739,
-        "fair_prob": 0.1877,
-        "n_books": 6,
-        "two_sided": false,
-        "ev_per_dollar": -0.1713,
-        "edge_vs_fair": -0.0436
-      }
-    },
-    {
-      "player_id": "00-0040718",
-      "name": "Travis Hunter",
-      "position": "WR",
-      "team": "JAX",
-      "opponent": "DAL",
-      "home": false,
-      "game_id": "2026_16_JAX_DAL",
-      "kickoff_utc": "2026-12-28T01:20:00+00:00",
-      "week": 16,
-      "confidence": "high",
-      "rookie": false,
-      "changed_teams": false,
-      "lambda": 0.15353,
-      "lambda_rush": 0.02759,
-      "lambda_rec": 0.12595,
-      "prob": 0.14233,
-      "expected_tds": 0.1535,
-      "team_expected_off_tds": 3.269,
-      "team_expected_rush_tds": 1.363,
-      "team_expected_rec_tds": 1.907,
-      "shares": {
-        "rush": 0.0162,
-        "rec": 0.0544
-      },
-      "usage": {
-        "carries": 6.6,
-        "goal_line_carries": 0.0,
-        "targets": 43.0,
-        "red_zone_targets": 5.0,
-        "prior_rush_tds": 0.0,
-        "prior_rec_tds": 1.6
-      },
-      "factors": {
-        "team_off_tds": {
-          "value": 3.2691,
-          "implied_points": 29.75,
-          "source": "game line"
-        },
-        "team_rush_split": {
-          "value": 0.4168,
-          "observed": 0.4278,
-          "n_tds": 70.6
-        },
-        "opp_rush": {
-          "value": 1.25,
-          "per_game": 1.504,
-          "n_games": 24.2
-        },
-        "opp_rec": {
-          "value": 1.2141,
-          "per_game": 1.942,
-          "n_games": 24.2
-        },
-        "game_line": {
-          "total": 56.5,
-          "spread": -3.0,
-          "implied_team_runs": 29.75
-        }
-      },
-      "break_even_american": 603,
-      "odds": {
-        "best_price_decimal": 8.75,
-        "best_price_american": 775,
-        "best_book": "BetMGM",
-        "implied_prob": 0.1143,
+        "best_price_decimal": 8.5,
+        "best_price_american": 750,
+        "best_book": "DraftKings",
+        "implied_prob": 0.1176,
         "fair_prob": 0.1179,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": 0.2454,
-        "edge_vs_fair": 0.0244
+        "ev_per_dollar": -0.115,
+        "edge_vs_fair": -0.0138
       }
     },
     {
-      "player_id": "00-0036637",
-      "name": "Noah Gray",
+      "player_id": "00-0036754",
+      "name": "Brock Wright",
       "position": "TE",
-      "team": "KC",
-      "opponent": "SF",
+      "team": "DET",
+      "opponent": "NYG",
       "home": true,
-      "game_id": "2026_16_SF_KC",
-      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "week": 16,
       "confidence": "high",
       "rookie": false,
       "changed_teams": false,
-      "lambda": 0.12132,
-      "lambda_rush": 0.0168,
-      "lambda_rec": 0.10452,
-      "prob": 0.11425,
-      "expected_tds": 0.1213,
-      "team_expected_off_tds": 2.364,
-      "team_expected_rush_tds": 0.917,
-      "team_expected_rec_tds": 1.448,
+      "lambda": 0.08032,
+      "lambda_rush": 0.02713,
+      "lambda_rec": 0.05319,
+      "prob": 0.07718,
+      "expected_tds": 0.0803,
+      "team_expected_off_tds": 2.52,
+      "team_expected_rush_tds": 1.066,
+      "team_expected_rec_tds": 1.454,
       "shares": {
-        "rush": 0.0229,
-        "rec": 0.0678
+        "rush": 0.0248,
+        "rec": 0.0328
       },
       "usage": {
         "carries": 0.0,
         "goal_line_carries": 0.0,
-        "targets": 58.8,
-        "red_zone_targets": 5.8,
+        "targets": 25.2,
+        "red_zone_targets": 3.2,
         "prior_rush_tds": 0.0,
-        "prior_rec_tds": 1.0
+        "prior_rec_tds": 1.2
       },
       "factors": {
         "team_off_tds": {
-          "value": 2.3644,
-          "implied_points": 22.5,
+          "value": 2.5204,
+          "implied_points": 23.75,
           "source": "game line"
         },
         "team_rush_split": {
-          "value": 0.3877,
-          "observed": 0.3883,
-          "n_tds": 61.8
+          "value": 0.423,
+          "observed": 0.4347,
+          "n_tds": 79.6
         },
         "opp_rush": {
-          "value": 0.8,
-          "per_game": 0.57,
+          "value": 1.0281,
+          "per_game": 0.975,
           "n_games": 24.2
         },
         "opp_rec": {
-          "value": 1.0651,
-          "per_game": 1.628,
+          "value": 1.1161,
+          "per_game": 1.736,
           "n_games": 24.2
         },
         "game_line": {
-          "total": 47.5,
-          "spread": 2.5,
-          "implied_team_runs": 22.5
+          "total": 51.5,
+          "spread": 4.0,
+          "implied_team_runs": 23.75
         }
       },
-      "break_even_american": 775,
+      "break_even_american": 1196,
       "odds": {
-        "best_price_decimal": 7.5,
-        "best_price_american": 650,
+        "best_price_decimal": 9.5,
+        "best_price_american": 850,
         "best_book": "DraftKings",
-        "implied_prob": 0.1333,
-        "fair_prob": 0.1324,
+        "implied_prob": 0.1053,
+        "fair_prob": 0.1048,
         "n_books": 6,
         "two_sided": false,
-        "ev_per_dollar": -0.1431,
-        "edge_vs_fair": -0.0182
+        "ev_per_dollar": -0.2668,
+        "edge_vs_fair": -0.0276
+      }
+    },
+    {
+      "player_id": "00-0038938",
+      "name": "Jalin Hyatt",
+      "position": "WR",
+      "team": "NYG",
+      "opponent": "DET",
+      "home": false,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.06569,
+      "lambda_rush": 0.02514,
+      "lambda_rec": 0.04055,
+      "prob": 0.06358,
+      "expected_tds": 0.0657,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
+      "shares": {
+        "rush": 0.0229,
+        "rec": 0.0221
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 12.4,
+        "red_zone_targets": 0.6,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.6763,
+          "implied_points": 25.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
+        },
+        "opp_rush": {
+          "value": 0.9346,
+          "per_game": 0.851,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.2259,
+          "per_game": 1.967,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
+        }
+      },
+      "break_even_american": 1473,
+      "odds": {
+        "best_price_decimal": 10.0,
+        "best_price_american": 900,
+        "best_book": "DraftKings",
+        "implied_prob": 0.1,
+        "fair_prob": 0.1011,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": -0.3642,
+        "edge_vs_fair": -0.0375
+      }
+    },
+    {
+      "player_id": "00-0031484",
+      "name": "Chris Manhertz",
+      "position": "TE",
+      "team": "NYG",
+      "opponent": "DET",
+      "home": false,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.06282,
+      "lambda_rush": 0.02514,
+      "lambda_rec": 0.03768,
+      "prob": 0.06089,
+      "expected_tds": 0.0628,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
+      "shares": {
+        "rush": 0.0229,
+        "rec": 0.0205
+      },
+      "usage": {
+        "carries": 0.0,
+        "goal_line_carries": 0.0,
+        "targets": 3.2,
+        "red_zone_targets": 1.6,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.6763,
+          "implied_points": 25.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
+        },
+        "opp_rush": {
+          "value": 0.9346,
+          "per_game": 0.851,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.2259,
+          "per_game": 1.967,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
+        }
+      },
+      "break_even_american": 1542,
+      "odds": {
+        "best_price_decimal": 36.0,
+        "best_price_american": 3500,
+        "best_book": "DraftKings",
+        "implied_prob": 0.0278,
+        "fair_prob": 0.027,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 1.192,
+        "edge_vs_fair": 0.0339
+      }
+    },
+    {
+      "player_id": "00-0033376",
+      "name": "Patrick Ricard",
+      "position": "RB",
+      "team": "NYG",
+      "opponent": "DET",
+      "home": false,
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "week": 16,
+      "confidence": "high",
+      "rookie": false,
+      "changed_teams": false,
+      "lambda": 0.06254,
+      "lambda_rush": 0.02446,
+      "lambda_rec": 0.03808,
+      "prob": 0.06063,
+      "expected_tds": 0.0625,
+      "team_expected_off_tds": 2.676,
+      "team_expected_rush_tds": 1.177,
+      "team_expected_rec_tds": 1.5,
+      "shares": {
+        "rush": 0.0222,
+        "rec": 0.0207
+      },
+      "usage": {
+        "carries": 1.6,
+        "goal_line_carries": 0.0,
+        "targets": 6.2,
+        "red_zone_targets": 2.0,
+        "prior_rush_tds": 0.0,
+        "prior_rec_tds": 0.0
+      },
+      "factors": {
+        "team_off_tds": {
+          "value": 2.6763,
+          "implied_points": 25.0,
+          "source": "game line"
+        },
+        "team_rush_split": {
+          "value": 0.4397,
+          "observed": 0.4626,
+          "n_tds": 58.8
+        },
+        "opp_rush": {
+          "value": 0.9346,
+          "per_game": 0.851,
+          "n_games": 24.2
+        },
+        "opp_rec": {
+          "value": 1.2259,
+          "per_game": 1.967,
+          "n_games": 24.2
+        },
+        "game_line": {
+          "total": 52.5,
+          "spread": 2.5,
+          "implied_team_runs": 25.0
+        }
+      },
+      "break_even_american": 1549,
+      "odds": {
+        "best_price_decimal": 29.0,
+        "best_price_american": 2800,
+        "best_book": "BetMGM",
+        "implied_prob": 0.0345,
+        "fair_prob": 0.0387,
+        "n_books": 6,
+        "two_sided": false,
+        "ev_per_dollar": 0.7583,
+        "edge_vs_fair": 0.022
       }
     }
   ]
